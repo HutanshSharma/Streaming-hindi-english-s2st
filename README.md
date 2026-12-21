@@ -12,7 +12,7 @@ H100 GPU, played back at their original timing.
 > **Model weights are not included.** Our model is fine-tuned from a checkpoint Sarvam AI provided for this
 > competition, and the rules limit that checkpoint, and any model made from it, to the competition.
 
-Built by Team 2477 for the Sarvam AI problem statement of Inter IIT Tech Meet 15.0 (November and December 2026).
+Built by Team 2477 for the Sarvam AI problem statement of Inter IIT Tech Meet 15.0 (November and December 2026). **Rank: 6 / 23.** See [the team](#team).
 
 ## Results
 
@@ -95,6 +95,17 @@ Pick a session and press Enter. No model runs during a replay; see [demo/README.
 | Scorer checks: `python eval/score.py --self-test` | nothing beyond this repository |
 | Server protocol test with a stand-in model ([container/README.md](container/README.md)) | only `aiohttp` |
 | Training, scoring and live translation | the dataset, the base weights and a GPU. The dataset and weights are not public |
+
+## Team
+
+1. [Himanshu](https://github.com/glassHandle)
+2. [Hutansh Sharma](https://github.com/hutanshSharma)
+3. [Sanyam Kansal](https://github.com/sanyam7700)
+4. [Deepesh Sonkar](https://github.com/deepesh16s)
+5. [Yashaswa Mathur](https://github.com/YASHASWAMATHUR)
+6. [Hemant Nagar](https://github.com/LASTHALFBLOODPRINCE)
+7. [Prithvi Singh Solanki](https://github.com/solanki-singh-prithvi)
+8. [Daksh Gupta](https://github.com/Daksh0212)
 
 ## Credits and rights
 
