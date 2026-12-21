@@ -1,0 +1,489 @@
+=== test set scoring starts Thu Dec  3 08:46:08 UTC 2026
+test clips: 415 (3.04 h) | not in the manifest: 0 | Hindi audio missing: 0 | not in held_out.txt: 0 | also in validation: 0
+=== base_test starts Thu Dec  3 08:46:08 UTC 2026
+415 records listed, 0 already done, 415 to run
+GPU: NVIDIA H100 80GB HBM3
+32/415 records, last batch 24 s for 5.8 min of Hindi
+64/415 records, last batch 27 s for 6.5 min of Hindi
+96/415 records, last batch 28 s for 7.4 min of Hindi
+128/415 records, last batch 29 s for 8.5 min of Hindi
+160/415 records, last batch 31 s for 9.6 min of Hindi
+192/415 records, last batch 33 s for 10.9 min of Hindi
+224/415 records, last batch 36 s for 12.7 min of Hindi
+256/415 records, last batch 40 s for 15.6 min of Hindi
+288/415 records, last batch 42 s for 17.8 min of Hindi
+320/415 records, last batch 44 s for 19.4 min of Hindi
+352/415 records, last batch 46 s for 20.7 min of Hindi
+384/415 records, last batch 48 s for 22.4 min of Hindi
+415/415 records, last batch 59 s for 25.4 min of Hindi
+{
+ "records_run_now": 415,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 484.9,
+ "hindi_audio_seconds": 10961.4
+}
+415 records in the run, 0 already transcribed, 415 to do
+Whisper large-v3 on cuda
+25/415 records, 9 s so far
+50/415 records, 19 s so far
+75/415 records, 29 s so far
+100/415 records, 39 s so far
+125/415 records, 50 s so far
+150/415 records, 63 s so far
+175/415 records, 78 s so far
+200/415 records, 93 s so far
+225/415 records, 109 s so far
+250/415 records, 132 s so far
+275/415 records, 159 s so far
+300/415 records, 190 s so far
+325/415 records, 223 s so far
+350/415 records, 254 s so far
+375/415 records, 288 s so far
+400/415 records, 328 s so far
+415/415 records, 352 s so far
+done: 201.7 min of English audio in 352 s; results in /mnt/localssd/user/eval_runs/base_test/asr.jsonl
+=== base_test done Thu Dec  3 09:00:50 UTC 2026
+
+TEST SET, speech                    base
+bleu                               30.77
+bleu_masked                        31.57
+acronym                            58.79
+amount                             82.08
+corrected value kept               88.46
+digit string                       36.42
+month or weekday                   98.47
+name                               72.54
+name, exact spelling               64.96
+negations kept                     90.92
+number                             77.65
+questions kept                     72.85
+first_word_after_hindi_starts       3.87
+last_word_after_hindi_ends          2.47
+average_lag                         3.02
+laal                                3.91
+extra_negations                       49
+unpunctuated_clips                    20
+
+TEST SET, text stream               base
+bleu                               31.63
+bleu_masked                        32.19
+acronym                            62.64
+amount                             94.22
+corrected value kept               92.31
+digit string                       58.64
+month or weekday                   98.98
+name                               78.68
+name, exact spelling               73.66
+negations kept                     90.92
+number                             84.31
+questions kept                     78.71
+first_word_after_hindi_starts       4.27
+last_word_after_hindi_ends          2.03
+average_lag                         3.16
+laal                                4.07
+extra_negations                       47
+unpunctuated_clips                     0
+
+clips with junk tokens                 0
+ended by the model                   412
+records                              415
+=== grpo3_t05k25_test starts Thu Dec  3 09:00:50 UTC 2026
+415 records listed, 0 already done, 415 to run
+GPU: NVIDIA H100 80GB HBM3
+32/415 records, last batch 24 s for 5.8 min of Hindi
+64/415 records, last batch 27 s for 6.5 min of Hindi
+96/415 records, last batch 28 s for 7.4 min of Hindi
+128/415 records, last batch 29 s for 8.5 min of Hindi
+160/415 records, last batch 31 s for 9.6 min of Hindi
+192/415 records, last batch 33 s for 10.9 min of Hindi
+224/415 records, last batch 36 s for 12.7 min of Hindi
+256/415 records, last batch 40 s for 15.6 min of Hindi
+288/415 records, last batch 42 s for 17.8 min of Hindi
+320/415 records, last batch 44 s for 19.4 min of Hindi
+352/415 records, last batch 46 s for 20.7 min of Hindi
+384/415 records, last batch 48 s for 22.4 min of Hindi
+415/415 records, last batch 59 s for 25.4 min of Hindi
+{
+ "records_run_now": 415,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.5,
+  "top_k": 250,
+  "top_k_text": 25
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 484.5,
+ "hindi_audio_seconds": 10961.4
+}
+415 records in the run, 0 already transcribed, 415 to do
+Whisper large-v3 on cuda
+25/415 records, 10 s so far
+50/415 records, 21 s so far
+75/415 records, 31 s so far
+100/415 records, 42 s so far
+125/415 records, 55 s so far
+150/415 records, 69 s so far
+175/415 records, 84 s so far
+200/415 records, 100 s so far
+225/415 records, 119 s so far
+250/415 records, 143 s so far
+275/415 records, 170 s so far
+300/415 records, 201 s so far
+325/415 records, 233 s so far
+350/415 records, 264 s so far
+375/415 records, 299 s so far
+400/415 records, 344 s so far
+415/415 records, 370 s so far
+done: 201.3 min of English audio in 370 s; results in /mnt/localssd/user/eval_runs/grpo3_t05k25_test/asr.jsonl
+=== grpo3_t05k25_test done Thu Dec  3 09:15:51 UTC 2026
+
+TEST SET, speech                    base   G .5k25
+bleu                               30.77     47.29
+bleu_masked                        31.57     47.87
+acronym                            58.79     71.43
+amount                             82.08     97.69
+corrected value kept               88.46     92.31
+digit string                       36.42     76.85
+month or weekday                   98.47     98.98
+name                               72.54     77.01
+name, exact spelling               64.96      69.2
+negations kept                     90.92     95.29
+number                             77.65     85.62
+questions kept                     72.85     71.77
+first_word_after_hindi_starts       3.87      2.97
+last_word_after_hindi_ends          2.47      2.37
+average_lag                         3.02      2.57
+laal                                3.91      3.02
+extra_negations                       49        44
+unpunctuated_clips                    20        62
+
+TEST SET, text stream               base   G .5k25
+bleu                               31.63     50.77
+bleu_masked                        32.19     51.14
+acronym                            62.64     84.62
+amount                             94.22     99.42
+corrected value kept               92.31     96.15
+digit string                       58.64     86.73
+month or weekday                   98.98     99.49
+name                               78.68     89.29
+name, exact spelling               73.66     86.72
+negations kept                     90.92     97.21
+number                             84.31     95.03
+questions kept                     78.71     86.45
+first_word_after_hindi_starts       4.27      3.31
+last_word_after_hindi_ends          2.03      2.23
+average_lag                         3.16      2.94
+laal                                4.07       3.0
+extra_negations                       47        45
+unpunctuated_clips                     0         0
+
+clips with junk tokens                 0         1
+ended by the model                   412       415
+records                              415       415
+=== full_sft_A_test starts Thu Dec  3 09:15:51 UTC 2026
+415 records listed, 0 already done, 415 to run
+GPU: NVIDIA H100 80GB HBM3
+32/415 records, last batch 24 s for 5.8 min of Hindi
+64/415 records, last batch 27 s for 6.5 min of Hindi
+96/415 records, last batch 28 s for 7.4 min of Hindi
+128/415 records, last batch 29 s for 8.5 min of Hindi
+160/415 records, last batch 31 s for 9.6 min of Hindi
+192/415 records, last batch 33 s for 10.9 min of Hindi
+224/415 records, last batch 36 s for 12.7 min of Hindi
+256/415 records, last batch 40 s for 15.6 min of Hindi
+288/415 records, last batch 42 s for 17.8 min of Hindi
+320/415 records, last batch 44 s for 19.4 min of Hindi
+352/415 records, last batch 46 s for 20.7 min of Hindi
+384/415 records, last batch 48 s for 22.4 min of Hindi
+415/415 records, last batch 59 s for 25.4 min of Hindi
+{
+ "records_run_now": 415,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 485.4,
+ "hindi_audio_seconds": 10961.4
+}
+415 records in the run, 0 already transcribed, 415 to do
+Whisper large-v3 on cuda
+25/415 records, 11 s so far
+50/415 records, 22 s so far
+75/415 records, 35 s so far
+100/415 records, 46 s so far
+125/415 records, 58 s so far
+150/415 records, 72 s so far
+175/415 records, 88 s so far
+200/415 records, 106 s so far
+225/415 records, 126 s so far
+250/415 records, 149 s so far
+275/415 records, 181 s so far
+300/415 records, 215 s so far
+325/415 records, 250 s so far
+350/415 records, 285 s so far
+375/415 records, 323 s so far
+400/415 records, 365 s so far
+415/415 records, 392 s so far
+done: 204.6 min of English audio in 392 s; results in /mnt/localssd/user/eval_runs/full_sft_A_test/asr.jsonl
+=== full_sft_A_test done Thu Dec  3 09:31:15 UTC 2026
+
+TEST SET, speech                    base   G .5k25     SFT A
+bleu                               30.77     47.29     44.31
+bleu_masked                        31.57     47.87     44.94
+acronym                            58.79     71.43     70.88
+amount                             82.08     97.69     91.33
+corrected value kept               88.46     92.31     96.15
+digit string                       36.42     76.85     75.62
+month or weekday                   98.47     98.98     98.98
+name                               72.54     77.01     79.35
+name, exact spelling               64.96      69.2     70.54
+negations kept                     90.92     95.29     94.94
+number                             77.65     85.62     84.05
+questions kept                     72.85     71.77     68.75
+first_word_after_hindi_starts       3.87      2.97      3.37
+last_word_after_hindi_ends          2.47      2.37      2.74
+average_lag                         3.02      2.57      2.98
+laal                                3.91      3.02      3.35
+extra_negations                       49        44        52
+unpunctuated_clips                    20        62        96
+
+TEST SET, text stream               base   G .5k25     SFT A
+bleu                               31.63     50.77     47.22
+bleu_masked                        32.19     51.14     47.62
+acronym                            62.64     84.62     80.77
+amount                             94.22     99.42     95.95
+corrected value kept               92.31     96.15     100.0
+digit string                       58.64     86.73     83.64
+month or weekday                   98.98     99.49     98.98
+name                               78.68     89.29      88.5
+name, exact spelling               73.66     86.72     84.93
+negations kept                     90.92     97.21     95.29
+number                             84.31     95.03     92.55
+questions kept                     78.71     86.45     83.87
+first_word_after_hindi_starts       4.27      3.31      3.69
+last_word_after_hindi_ends          2.03      2.23      2.65
+average_lag                         3.16      2.94      3.46
+laal                                4.07       3.0      3.43
+extra_negations                       47        45        55
+unpunctuated_clips                     0         0         0
+
+clips with junk tokens                 0         1         0
+ended by the model                   412       415       415
+records                              415       415       415
+=== full_grpo3_A_test starts Thu Dec  3 09:31:15 UTC 2026
+415 records listed, 0 already done, 415 to run
+GPU: NVIDIA H100 80GB HBM3
+32/415 records, last batch 24 s for 5.8 min of Hindi
+64/415 records, last batch 26 s for 6.5 min of Hindi
+96/415 records, last batch 28 s for 7.4 min of Hindi
+128/415 records, last batch 29 s for 8.5 min of Hindi
+160/415 records, last batch 31 s for 9.6 min of Hindi
+192/415 records, last batch 33 s for 10.9 min of Hindi
+224/415 records, last batch 36 s for 12.7 min of Hindi
+256/415 records, last batch 40 s for 15.6 min of Hindi
+288/415 records, last batch 42 s for 17.8 min of Hindi
+320/415 records, last batch 44 s for 19.4 min of Hindi
+352/415 records, last batch 46 s for 20.7 min of Hindi
+384/415 records, last batch 48 s for 22.4 min of Hindi
+415/415 records, last batch 59 s for 25.4 min of Hindi
+{
+ "records_run_now": 415,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 484.6,
+ "hindi_audio_seconds": 10961.4
+}
+415 records in the run, 0 already transcribed, 415 to do
+Whisper large-v3 on cuda
+25/415 records, 10 s so far
+50/415 records, 22 s so far
+75/415 records, 34 s so far
+100/415 records, 46 s so far
+125/415 records, 60 s so far
+150/415 records, 74 s so far
+175/415 records, 92 s so far
+200/415 records, 109 s so far
+225/415 records, 130 s so far
+250/415 records, 156 s so far
+275/415 records, 186 s so far
+300/415 records, 218 s so far
+325/415 records, 253 s so far
+350/415 records, 288 s so far
+375/415 records, 326 s so far
+400/415 records, 364 s so far
+415/415 records, 391 s so far
+done: 200.3 min of English audio in 391 s; results in /mnt/localssd/user/eval_runs/full_grpo3_A_test/asr.jsonl
+=== full_grpo3_A_test done Thu Dec  3 09:46:35 UTC 2026
+
+TEST SET, speech                    base   G .5k25     SFT A  GRPO def
+bleu                               30.77     47.29     44.31     45.22
+bleu_masked                        31.57     47.87     44.94      45.8
+acronym                            58.79     71.43     70.88     71.98
+amount                             82.08     97.69     91.33     93.06
+corrected value kept               88.46     92.31     96.15     92.31
+digit string                       36.42     76.85     75.62      75.0
+month or weekday                   98.47     98.98     98.98     98.98
+name                               72.54     77.01     79.35     75.11
+name, exact spelling               64.96      69.2     70.54     66.85
+negations kept                     90.92     95.29     94.94     93.54
+number                             77.65     85.62     84.05     85.23
+questions kept                     72.85     71.77     68.75     77.78
+first_word_after_hindi_starts       3.87      2.97      3.37      2.85
+last_word_after_hindi_ends          2.47      2.37      2.74      2.21
+average_lag                         3.02      2.57      2.98      2.51
+laal                                3.91      3.02      3.35      2.95
+extra_negations                       49        44        52        45
+unpunctuated_clips                    20        62        96        72
+
+TEST SET, text stream               base   G .5k25     SFT A  GRPO def
+bleu                               31.63     50.77     47.22     48.52
+bleu_masked                        32.19     51.14     47.62     48.92
+acronym                            62.64     84.62     80.77     81.87
+amount                             94.22     99.42     95.95     95.95
+corrected value kept               92.31     96.15     100.0     96.15
+digit string                       58.64     86.73     83.64     81.79
+month or weekday                   98.98     99.49     98.98     98.98
+name                               78.68     89.29      88.5     86.38
+name, exact spelling               73.66     86.72     84.93     84.04
+negations kept                     90.92     97.21     95.29     96.16
+number                             84.31     95.03     92.55     93.33
+questions kept                     78.71     86.45     83.87      87.1
+first_word_after_hindi_starts       4.27      3.31      3.69      3.21
+last_word_after_hindi_ends          2.03      2.23      2.65      2.05
+average_lag                         3.16      2.94      3.46      2.86
+laal                                4.07       3.0      3.43      2.88
+extra_negations                       47        45        55        47
+unpunctuated_clips                     0         0         0         0
+
+clips with junk tokens                 0         1         0        14
+ended by the model                   412       415       415       415
+records                              415       415       415       415
+=== full_sft_B_test starts Thu Dec  3 09:46:35 UTC 2026
+415 records listed, 0 already done, 415 to run
+GPU: NVIDIA H100 80GB HBM3
+32/415 records, last batch 24 s for 5.8 min of Hindi
+64/415 records, last batch 26 s for 6.5 min of Hindi
+96/415 records, last batch 28 s for 7.4 min of Hindi
+128/415 records, last batch 29 s for 8.5 min of Hindi
+160/415 records, last batch 31 s for 9.6 min of Hindi
+192/415 records, last batch 33 s for 10.9 min of Hindi
+224/415 records, last batch 36 s for 12.7 min of Hindi
+256/415 records, last batch 40 s for 15.6 min of Hindi
+288/415 records, last batch 42 s for 17.8 min of Hindi
+320/415 records, last batch 44 s for 19.4 min of Hindi
+352/415 records, last batch 46 s for 20.7 min of Hindi
+384/415 records, last batch 48 s for 22.4 min of Hindi
+415/415 records, last batch 59 s for 25.4 min of Hindi
+{
+ "records_run_now": 415,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 485.0,
+ "hindi_audio_seconds": 10961.4
+}
+415 records in the run, 0 already transcribed, 415 to do
+Whisper large-v3 on cuda
+25/415 records, 11 s so far
+50/415 records, 23 s so far
+75/415 records, 34 s so far
+100/415 records, 46 s so far
+125/415 records, 60 s so far
+150/415 records, 74 s so far
+175/415 records, 91 s so far
+200/415 records, 107 s so far
+225/415 records, 127 s so far
+250/415 records, 152 s so far
+275/415 records, 182 s so far
+300/415 records, 216 s so far
+325/415 records, 253 s so far
+350/415 records, 289 s so far
+375/415 records, 325 s so far
+400/415 records, 367 s so far
+415/415 records, 391 s so far
+done: 200.5 min of English audio in 391 s; results in /mnt/localssd/user/eval_runs/full_sft_B_test/asr.jsonl
+=== full_sft_B_test done Thu Dec  3 10:01:57 UTC 2026
+
+TEST SET, speech                    base   G .5k25     SFT A  GRPO def     SFT B
+bleu                               30.77     47.29     44.31     45.22     39.23
+bleu_masked                        31.57     47.87     44.94      45.8     39.72
+acronym                            58.79     71.43     70.88     71.98     70.33
+amount                             82.08     97.69     91.33     93.06     93.64
+corrected value kept               88.46     92.31     96.15     92.31     92.31
+digit string                       36.42     76.85     75.62      75.0     75.62
+month or weekday                   98.47     98.98     98.98     98.98     97.45
+name                               72.54     77.01     79.35     75.11     76.56
+name, exact spelling               64.96      69.2     70.54     66.85     67.86
+negations kept                     90.92     95.29     94.94     93.54     91.97
+number                             77.65     85.62     84.05     85.23     84.18
+questions kept                     72.85     71.77     68.75     77.78     72.32
+first_word_after_hindi_starts       3.87      2.97      3.37      2.85      2.28
+last_word_after_hindi_ends          2.47      2.37      2.74      2.21      2.04
+average_lag                         3.02      2.57      2.98      2.51      2.06
+laal                                3.91      3.02      3.35      2.95      2.46
+extra_negations                       49        44        52        45        76
+unpunctuated_clips                    20        62        96        72        96
+
+TEST SET, text stream               base   G .5k25     SFT A  GRPO def     SFT B
+bleu                               31.63     50.77     47.22     48.52     41.97
+bleu_masked                        32.19     51.14     47.62     48.92     42.31
+acronym                            62.64     84.62     80.77     81.87     76.37
+amount                             94.22     99.42     95.95     95.95     98.27
+corrected value kept               92.31     96.15     100.0     96.15     96.15
+digit string                       58.64     86.73     83.64     81.79     80.56
+month or weekday                   98.98     99.49     98.98     98.98     97.45
+name                               78.68     89.29      88.5     86.38     85.38
+name, exact spelling               73.66     86.72     84.93     84.04     82.03
+negations kept                     90.92     97.21     95.29     96.16     93.19
+number                             84.31     95.03     92.55     93.33     92.03
+questions kept                     78.71     86.45     83.87      87.1     82.58
+first_word_after_hindi_starts       4.27      3.31      3.69      3.21      2.63
+last_word_after_hindi_ends          2.03      2.23      2.65      2.05      1.91
+average_lag                         3.16      2.94      3.46      2.86      2.55
+laal                                4.07       3.0      3.43      2.88      2.51
+extra_negations                       47        45        55        47        76
+unpunctuated_clips                     0         0         0         0         0
+
+clips with junk tokens                 0         1         0        14         0
+ended by the model                   412       415       415       415       415
+records                              415       415       415       415       415
+home folder: 51G	/home/user
+=== test set scoring finished Thu Dec  3 10:02:06 UTC 2026

@@ -1,0 +1,19 @@
+hiacc: 298 records, 775 sentences
+   sentences with lakh or crore          0    0.0 %
+   sentences with name                 257   33.2 %
+   sentences with negation              50    6.5 %
+   sentences with number                61    7.9 %
+indicvoices: 17020 records, 51473 sentences
+   sentences with amount              2401    4.7 %
+   sentences with digit string        2144    4.2 %
+   sentences with lakh or crore        481    0.9 %
+   sentences with name               11259   21.9 %
+   sentences with negation           11430   22.2 %
+   sentences with number              7088   13.8 %
+team: 2598 records, 19499 sentences
+   sentences with amount              2504   12.8 %
+   sentences with digit string        5839   29.9 %
+   sentences with lakh or crore        639    3.3 %
+   sentences with name                9975   51.2 %
+   sentences with negation            5861   30.1 %
+   sentences with number              8593   44.1 %

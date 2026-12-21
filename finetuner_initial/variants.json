@@ -1,0 +1,9 @@
+{
+  "_about": "Where each English sentence starts on the Hindi timeline. start = max(hi_start + max(min_lag, lag_share * hindi sentence length) + U(0, jitter), previous English end + gap). Seconds. jitter is drawn once per sentence, seeded by record id, so a variant is always built the same way.",
+  "lag1.0": {"min_lag": 1.0, "lag_share": 0.3, "gap": 0.15, "jitter": 0.0},
+  "lag1.5": {"min_lag": 1.5, "lag_share": 0.4, "gap": 0.15, "jitter": 0.0},
+  "lag2.0": {"min_lag": 2.0, "lag_share": 0.5, "gap": 0.15, "jitter": 0.0},
+  "lag2.5": {"min_lag": 2.5, "lag_share": 0.6, "gap": 0.15, "jitter": 0.0},
+  "lag1.5r": {"min_lag": 1.5, "lag_share": 0.4, "gap": 0.15, "jitter": 0.5},
+  "lag1.0r": {"min_lag": 1.0, "lag_share": 0.3, "gap": 0.15, "jitter": 0.5}
+}

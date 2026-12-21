@@ -1,0 +1,42 @@
+Rebuild check of the Part A dataset, 3 December 2026, on a laptop CPU
+
+data_pipeline/rebuild.py built the dataset again from its sources (stages: stitch, team-wav, assemble, and
+stage 6, final English). Below: the SHA-256 of each rebuilt file and of the delivered file, computed afterwards
+with sha256sum, and the validator's result on the rebuilt manifest.
+
+manifest.jsonl
+  rebuilt    56b359ad10f4676ed5f0cc68612a7bedb31c091c224bce068e0d9062b7aa1741
+  delivered  56b359ad10f4676ed5f0cc68612a7bedb31c091c224bce068e0d9062b7aa1741
+  identical: True
+
+sources/indicvoices/transcripts.jsonl
+  rebuilt    4a76b6b1bf57a62c7471d21399f9ce37ae77b598be27f385fe4fa24035b1b607
+  delivered  4a76b6b1bf57a62c7471d21399f9ce37ae77b598be27f385fe4fa24035b1b607
+  identical: True
+
+sources/hiacc/transcripts.jsonl
+  rebuilt    11934b4672d4ffc9097430091153c6dd9dfc549ef0ac5d5757deeb9229229165
+  delivered  11934b4672d4ffc9097430091153c6dd9dfc549ef0ac5d5757deeb9229229165
+  identical: True
+
+sources/recordings/transcripts.jsonl
+  rebuilt    ec1348094f0a5d301f118e770eccd0d6d2cac3f967f5c644243253134b4154ea
+  delivered  ec1348094f0a5d301f118e770eccd0d6d2cac3f967f5c644243253134b4154ea
+  identical: True
+
+All four files byte-identical: True
+
+Validator output on the rebuilt manifest (validate_part_a.py), from the rebuild log:
+  Part A dataset validator
+  manifest: <work>\merged\manifest.jsonl
+  
+  Dataset
+    records              19,916
+    clip audio           131.43 h; longest clip 59.6 s
+    unique Hindi audio   129.94 h of the 200 h cap (real 129.94 h, synthetic 0.00 h)
+      IndicVoices hindi (ai4bharat/IndicVoice…  96.19 h
+      team recordings (scripted read speech b…  32.48 h
+      HiACC adult (Hinglish Adult and Childre…  1.26 h
+  
+  RESULT: PASS (0 errors)
+  exit code 0

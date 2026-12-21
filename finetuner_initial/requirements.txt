@@ -1,0 +1,3 @@
+torch==2.9.1
+moshi==0.2.13
+hibiki-zero==0.0.4

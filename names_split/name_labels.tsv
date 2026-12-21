@@ -1,0 +1,315 @@
+record_id	source	word	phrase	kind	speech_base	speech_final	text_base	text_final
+rec-000209	indicvoices	madhya	Madhya Pradesh	place	1	1	1	1
+rec-000209	indicvoices	pradesh	Madhya Pradesh	place	1	1	1	1
+rec-000209	indicvoices	gwalior	Gwalior	place	1	1	1	1
+rec-000209	indicvoices	pradesh	Pradesh	place	1	1	1	1
+rec-000209	indicvoices	chambal	Chambal	place	1	1	1	1
+rec-000209	indicvoices	malwa	Malwa	place	1	1	1	1
+rec-000209	indicvoices	madhya	Madhya Pradesh	place	1	1	1	1
+rec-000209	indicvoices	pradesh	Madhya Pradesh	place	1	1	1	1
+rec-000209	indicvoices	betul	Betul	place	1	0	1	1
+rec-000209	indicvoices	chhindwara	Chhindwara	place	1	1	1	1
+rec-000209	indicvoices	ganj	Ganj Basoda	place	0	0	0	0
+rec-000209	indicvoices	basoda	Ganj Basoda	place	0	0	0	0
+rec-000209	indicvoices	vidisha	Vidisha	place	1	1	1	1
+rec-000209	indicvoices	morena	Morena	place	1	1	1	1
+rec-000209	indicvoices	gwalior	Gwalior	place	1	1	1	1
+rec-000209	indicvoices	khandwa	Khandwa	place	1	1	1	1
+rec-000209	indicvoices	indore	Indore	place	1	1	1	1
+rec-000209	indicvoices	jabalpur	Jabalpur	place	1	1	1	1
+rec-000354	indicvoices	rajasthan	Rajasthan	place	1	1	1	1
+rec-000407	indicvoices	madhya	Madhya Pradesh	place	1	1	1	1
+rec-000407	indicvoices	pradesh	Madhya Pradesh	place	1	1	1	1
+rec-000407	indicvoices	congress	Congress	organisation	1	1	1	1
+rec-000407	indicvoices	samajwadi	Samajwadi Party	organisation	1	1	1	1
+rec-000407	indicvoices	party	Samajwadi Party	organisation	1	1	1	1
+rec-000407	indicvoices	bhil	Bhil Party	organisation	0	0	1	1
+rec-000407	indicvoices	party	Bhil Party	organisation	1	1	1	1
+rec-000407	indicvoices	pichhda	Pichhda Varg Morcha	organisation	0	0	0	0
+rec-000407	indicvoices	varg	Pichhda Varg Morcha	organisation	0	0	0	0
+rec-000407	indicvoices	morcha	Pichhda Varg Morcha	organisation	1	1	1	1
+rec-000407	indicvoices	aam	Aam Aadmi Party	organisation	1	1	1	1
+rec-000407	indicvoices	aadmi	Aam Aadmi Party	organisation	1	1	1	1
+rec-000407	indicvoices	party	Aam Aadmi Party	organisation	1	1	1	1
+rec-000407	indicvoices	shivraj	Shivraj Singh Chouhan	person	1	1	1	1
+rec-000407	indicvoices	singh	Shivraj Singh Chouhan	person	1	1	1	1
+rec-000407	indicvoices	chouhan	Shivraj Singh Chouhan	person	1	1	1	1
+rec-000407	indicvoices	narendra	Narendra Singh Tomar	person	0	1	0	1
+rec-000407	indicvoices	singh	Narendra Singh Tomar	person	1	1	1	1
+rec-000407	indicvoices	tomar	Narendra Singh Tomar	person	0	1	0	1
+rec-000407	indicvoices	jyotiraditya	Jyotiraditya Scindia	person	0	0	0	1
+rec-000407	indicvoices	scindia	Jyotiraditya Scindia	person	0	0	0	1
+rec-000407	indicvoices	kamal	Kamal Nath	person	0	1	0	1
+rec-000407	indicvoices	nath	Kamal Nath	person	0	1	0	1
+rec-000407	indicvoices	digvijaya	Digvijaya Singh	person	0	1	0	1
+rec-000407	indicvoices	singh	Digvijaya Singh	person	1	1	1	1
+rec-000407	indicvoices	kailash	Kailash Vijayvargiya	person	0	1	0	1
+rec-000407	indicvoices	vijayvargiya	Kailash Vijayvargiya	person	0	0	0	1
+rec-000407	indicvoices	narottam	Narottam Mishra	person	0	1	0	1
+rec-000407	indicvoices	mishra	Narottam Mishra	person	0	1	0	1
+rec-000965	indicvoices	pradesh	Pradesh's	place	1	0	1	1
+rec-001089	indicvoices	come	Come	other	1	1	1	1
+rec-001203	indicvoices	begusarai	Begusarai	place	1	1	1	1
+rec-001203	indicvoices	begusarai	Begusarai	place	1	1	1	1
+rec-001244	indicvoices	bjp	BJP's	organisation	0	0	0	0
+rec-001244	indicvoices	hindutva	Hindutva	other	1	1	1	1
+rec-001244	indicvoices	hindu	Hindu	other	1	1	1	1
+rec-001244	indicvoices	congress	Congress's	organisation	1	1	1	1
+rec-001244	indicvoices	muslim	Muslim	other	0	0	0	0
+rec-001301	indicvoices	india	India	place	1	1	1	1
+rec-001301	indicvoices	india	India	place	1	1	1	1
+rec-001317	indicvoices	tehsildar	Tehsildar's	other	0	0	1	1
+rec-001317	indicvoices	public	Public Service Center	organisation	1	0	1	0
+rec-001317	indicvoices	service	Public Service Center	organisation	1	0	1	0
+rec-001317	indicvoices	center	Public Service Center	organisation	0	0	1	0
+rec-001317	indicvoices	nagar	Nagar Nigam Chhindwara	organisation	0	0	0	0
+rec-001317	indicvoices	nigam	Nagar Nigam Chhindwara	organisation	0	0	0	0
+rec-001317	indicvoices	chhindwara	Nagar Nigam Chhindwara	organisation	0	0	0	1
+rec-001629	indicvoices	madhya	Madhya Pradesh	place	1	1	1	1
+rec-001629	indicvoices	pradesh	Madhya Pradesh	place	1	1	1	1
+rec-002226	indicvoices	madhya	Madhya Pradesh	place	1	1	1	1
+rec-002226	indicvoices	pradesh	Madhya Pradesh	place	1	1	1	1
+rec-002571	indicvoices	begusarai	Begusarai	place	1	0	1	1
+rec-003283	indicvoices	begusarai	Begusarai	place	1	1	1	1
+rec-003283	indicvoices	suvi	Suvi Kumari	person	0	0	0	0
+rec-003283	indicvoices	kumari	Suvi Kumari	person	1	1	1	1
+rec-003283	indicvoices	begusarai	Begusarai	place	1	1	1	1
+rec-003283	indicvoices	begusarai	Begusarai	place	1	1	1	1
+rec-003283	indicvoices	begusarai	Begusarai	place	1	1	1	1
+rec-004117	indicvoices	free	Free Fire	product or brand	1	1	1	1
+rec-004117	indicvoices	fire	Free Fire	product or brand	1	1	1	1
+rec-004272	indicvoices	begusarai	Begusarai	place	0	0	0	0
+rec-004491	indicvoices	sadar	Sadar	organisation	1	1	1	1
+rec-004491	indicvoices	sadar	Sadar	organisation	1	1	1	1
+rec-004680	indicvoices	indira	Indira Gandhi Ayurveda Institute	organisation	1	1	1	1
+rec-004680	indicvoices	gandhi	Indira Gandhi Ayurveda Institute	organisation	1	1	1	1
+rec-004680	indicvoices	ayurveda	Indira Gandhi Ayurveda Institute	organisation	0	0	0	0
+rec-004680	indicvoices	institute	Indira Gandhi Ayurveda Institute	organisation	0	1	0	1
+rec-005307	hiacc	south	South Indian	other	1	1	1	1
+rec-005307	hiacc	indian	South Indian	other	1	1	1	1
+rec-005307	hiacc	gujarat	Gujarat	place	1	1	1	1
+rec-005307	hiacc	delhi	Delhi	place	1	1	1	1
+rec-005307	hiacc	delhi	Delhi	place	1	1	1	1
+rec-005307	hiacc	delhi	Delhi	place	1	1	1	1
+rec-005307	hiacc	lucknow	Lucknow	place	1	1	1	1
+rec-005317	hiacc	saharanpur	Saharanpur	place	0	1	0	1
+rec-005330	hiacc	chintu	Chintu	person	1	1	1	1
+rec-005330	hiacc	raju	Raju	person	1	1	1	1
+rec-005330	hiacc	raju	Raju	person	1	1	1	1
+rec-005416	hiacc	veer	Veer	person	0	1	0	1
+rec-005416	hiacc	diya	Diya	person	0	0	1	1
+rec-005434	hiacc	diwali	Diwali	other	1	1	1	1
+rec-005445	hiacc	batman	Batman	product or brand	1	0	1	0
+rec-005447	hiacc	chintu	Chintu	person	0	0	0	0
+rec-005447	hiacc	raju	Raju's	person	0	0	0	0
+rec-005447	hiacc	veer	Veer	person	1	1	1	1
+rec-005447	hiacc	diya	Diya	person	1	0	1	0
+rec-005447	hiacc	diya	Diya	person	1	0	1	0
+rec-005493	hiacc	chintu	Chintu	person	1	1	1	1
+rec-005493	hiacc	raju	Raju	person	1	1	1	1
+rec-005493	hiacc	raju	Raju	person	1	1	1	1
+rec-005497	hiacc	chintu	Chintu	person	1	1	1	1
+rec-005497	hiacc	raju	Raju	person	1	1	1	1
+rec-005497	hiacc	chintu	Chintu	person	1	1	1	1
+rec-005497	hiacc	raju	Raju	person	1	1	1	1
+rec-005497	hiacc	chintu	Chintu	person	1	1	1	1
+rec-005497	hiacc	raju	Raju	person	1	1	1	1
+rec-005503	hiacc	chintu	Chintu	person	1	1	1	1
+rec-005503	hiacc	raju	Raju	person	1	1	1	1
+rec-005503	hiacc	chintu	Chintu	person	1	1	1	1
+rec-005503	hiacc	raju	Raju	person	1	1	1	1
+rec-005507	hiacc	indian	Indian	other	1	1	1	1
+rec-005507	hiacc	chinese	Chinese	other	1	1	1	1
+rec-005507	hiacc	indian	Indian	other	1	1	1	1
+rec-005513	hiacc	chintu	Chintu	person	1	1	1	1
+rec-005513	hiacc	raju	Raju's	person	1	0	1	0
+rec-005513	hiacc	veer	Veer	person	1	1	1	1
+rec-005513	hiacc	diya	Diya	person	1	1	1	1
+rec-005629	indicvoices	all	All India	other	1	1	1	1
+rec-005629	indicvoices	india	All India	other	1	1	1	1
+rec-005697	indicvoices	golden	Golden	product or brand	1	1	1	1
+rec-005697	indicvoices	rohu	Rohu	product or brand	1	1	1	1
+rec-005697	indicvoices	golden	Golden	product or brand	1	1	1	1
+rec-005697	indicvoices	rohu	Rohu	product or brand	1	1	1	1
+rec-005892	indicvoices	aadhaar	Aadhaar	product or brand	1	1	1	1
+rec-006174	indicvoices	vivo	Vivo	product or brand	1	1	1	1
+rec-006214	indicvoices	jaipur	Jaipur	place	1	1	1	1
+rec-006214	indicvoices	narayan	Narayan Singh Circle	place	1	0	1	1
+rec-006214	indicvoices	singh	Narayan Singh Circle	place	1	0	1	0
+rec-006214	indicvoices	circle	Narayan Singh Circle	place	1	1	1	1
+rec-006214	indicvoices	kela	Kela Devi	place	0	0	0	0
+rec-006214	indicvoices	devi	Kela Devi	place	0	0	1	1
+rec-006376	indicvoices	pune	Pune	place	1	1	1	1
+rec-006376	indicvoices	pune	Pune	place	1	1	1	1
+rec-006376	indicvoices	raj	Raj Hotel	organisation	0	1	0	1
+rec-006376	indicvoices	hotel	Raj Hotel	organisation	1	1	1	1
+rec-006382	indicvoices	bolero	Bolero	product or brand	1	1	1	1
+rec-006382	indicvoices	scorpio	Scorpio	product or brand	1	1	1	1
+rec-006792	indicvoices	kela	Kela Devi	place	1	0	0	0
+rec-006792	indicvoices	devi	Kela Devi	place	1	1	1	1
+rec-006792	indicvoices	karauli	Karauli	place	1	1	1	1
+rec-006792	indicvoices	karauli	Karauli	place	1	1	1	1
+rec-006792	indicvoices	radha	Radha Mohan Madan Mohan	place	1	1	1	1
+rec-006792	indicvoices	mohan	Radha Mohan Madan Mohan	place	1	1	1	1
+rec-006792	indicvoices	madan	Radha Mohan Madan Mohan	place	1	1	1	1
+rec-006792	indicvoices	mohan	Radha Mohan Madan Mohan	place	1	1	1	1
+rec-006792	indicvoices	pachnawa	Pachnawa	place	0	0	0	1
+rec-006918	indicvoices	vartman	Vartman Nagar	place	0	0	0	0
+rec-006918	indicvoices	nagar	Vartman Nagar	place	0	0	0	0
+rec-007463	indicvoices	kanan	Kanan National Park	place	0	1	0	0
+rec-007463	indicvoices	national	Kanan National Park	place	0	0	0	0
+rec-007463	indicvoices	park	Kanan National Park	place	0	1	0	1
+rec-007774	indicvoices	saraswati	Saraswati Vidya Mandir	organisation	1	1	1	1
+rec-007774	indicvoices	vidya	Saraswati Vidya Mandir	organisation	1	1	1	1
+rec-007774	indicvoices	mandir	Saraswati Vidya Mandir	organisation	1	1	1	1
+rec-007774	indicvoices	yash	Yash's	person	1	1	1	1
+rec-007774	indicvoices	yash	Yash Kushwaha's	person	1	1	1	1
+rec-007774	indicvoices	kushwaha	Yash Kushwaha's	person	0	1	0	1
+rec-007843	indicvoices	anvesh	Anvesh	person	0	0	0	0
+rec-007883	indicvoices	harda	Harda	place	0	1	1	1
+rec-008900	indicvoices	vartman	Vartman Nagar	place	0	0	0	0
+rec-008900	indicvoices	nagar	Vartman Nagar	place	0	1	1	1
+rec-008900	indicvoices	gurukul	Gurukul School	organisation	1	1	1	1
+rec-008900	indicvoices	school	Gurukul School	organisation	1	1	1	1
+rec-008960	indicvoices	hindaun	Hindaun	place	1	1	1	1
+rec-009572	indicvoices	meesho	Meesho	organisation	0	0	1	1
+rec-009815	indicvoices	meesho	Meesho	organisation	0	0	1	1
+rec-010026	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-010124	indicvoices	meesho	Meesho	organisation	0	0	1	1
+rec-010234	indicvoices	usha	Usha	product or brand	1	1	1	1
+rec-010234	indicvoices	usha	Usha	product or brand	1	1	1	1
+rec-010357	indicvoices	amazon	Amazon Bazaar	organisation	0	0	0	0
+rec-010357	indicvoices	bazaar	Amazon Bazaar	organisation	0	1	0	1
+rec-010906	indicvoices	amazon	Amazon	organisation	1	1	1	1
+rec-010960	indicvoices	subi	Subi	person	0	0	1	0
+rec-011018	indicvoices	uber	Uber	organisation	0	0	0	0
+rec-011018	indicvoices	roshanpura	Roshanpura	place	1	1	1	1
+rec-011018	indicvoices	roshanpura	Roshanpura	place	1	1	1	1
+rec-011018	indicvoices	gulmohar	Gulmohar Colony	place	1	1	1	1
+rec-011018	indicvoices	colony	Gulmohar Colony	place	1	1	1	1
+rec-011018	indicvoices	chunabhatti	Chunabhatti	place	1	0	0	0
+rec-011018	indicvoices	chunabhatti	Chunabhatti	place	1	0	0	0
+rec-011031	indicvoices	ola	Ola Uber	organisation	1	1	1	1
+rec-011031	indicvoices	uber	Ola Uber	organisation	0	1	1	1
+rec-011031	indicvoices	ola	Ola Uber	organisation	1	1	1	1
+rec-011031	indicvoices	uber	Ola Uber	organisation	0	1	1	1
+rec-011080	indicvoices	mohini	Mohini	person	1	1	1	1
+rec-011080	indicvoices	nagar	MP Nagar	place	1	1	1	1
+rec-011080	indicvoices	nagar	MP Nagar	place	1	1	1	1
+rec-011080	indicvoices	nagar	MP Nagar	place	1	1	1	1
+rec-011259	indicvoices	swadisht	Swadisht Bhojan Restaurant	organisation	0	1	1	1
+rec-011259	indicvoices	bhojan	Swadisht Bhojan Restaurant	organisation	0	0	0	0
+rec-011259	indicvoices	restaurant	Swadisht Bhojan Restaurant	organisation	1	1	1	1
+rec-011505	indicvoices	google	Google	organisation	1	1	1	1
+rec-011696	indicvoices	municipal	Municipal Corporation	organisation	1	1	1	1
+rec-011696	indicvoices	corporation	Municipal Corporation	organisation	1	1	1	1
+rec-011696	indicvoices	municipal	Municipal Corporation	organisation	1	1	1	1
+rec-011696	indicvoices	corporation	Municipal Corporation	organisation	1	1	1	1
+rec-011696	indicvoices	kanchan	Kanchan Niwas	place	1	1	0	1
+rec-011696	indicvoices	niwas	Kanchan Niwas	place	1	1	0	1
+rec-011696	indicvoices	kanchan	Kanchan Niwas	place	1	1	0	1
+rec-011696	indicvoices	niwas	Kanchan Niwas	place	1	1	0	1
+rec-011735	indicvoices	promoli	Promoli	place	1	1	1	1
+rec-011775	indicvoices	sunflower	Sunflower School	organisation	1	1	1	1
+rec-011775	indicvoices	school	Sunflower School	organisation	1	1	1	1
+rec-011923	indicvoices	swiggy	Swiggy	organisation	1	1	1	1
+rec-011935	indicvoices	google	Google Chrome	product or brand	1	1	1	1
+rec-011935	indicvoices	chrome	Google Chrome	product or brand	1	1	1	1
+rec-012023	indicvoices	bagwan	Bagwan Hotel	organisation	1	1	0	0
+rec-012023	indicvoices	hotel	Bagwan Hotel	organisation	1	1	1	1
+rec-012172	indicvoices	mohan	Mohan Nagar	place	1	0	1	0
+rec-012172	indicvoices	nagar	Mohan Nagar	place	1	0	1	0
+rec-012172	indicvoices	hindaun	Hindaun City	place	1	1	1	1
+rec-012172	indicvoices	city	Hindaun City	place	1	1	1	1
+rec-012214	indicvoices	swiggy	Swiggy	organisation	0	1	0	1
+rec-012442	indicvoices	mohini	Mohini	person	1	1	1	1
+rec-012442	indicvoices	nariyal	Nariyal Kheda	place	0	0	0	0
+rec-012442	indicvoices	kheda	Nariyal Kheda	place	0	0	0	0
+rec-012442	indicvoices	bhopal	Bhopal	place	1	1	1	1
+rec-012506	indicvoices	mohini	Mohini	person	1	1	1	1
+rec-012506	indicvoices	raju	Raju Dhaba	organisation	1	0	1	1
+rec-012506	indicvoices	dhaba	Raju Dhaba	organisation	1	0	1	1
+rec-012506	indicvoices	bungalow	DIG Bungalow	place	0	0	0	0
+rec-012506	indicvoices	narekhera	Narekhera	place	1	1	1	1
+rec-012539	indicvoices	bhagwati	Bhagwati Sthan	place	0	1	0	1
+rec-012539	indicvoices	sthan	Bhagwati Sthan	place	0	0	1	1
+rec-012539	indicvoices	bhagwati	Bhagwati Sthan	place	0	1	0	1
+rec-012539	indicvoices	sthan	Bhagwati Sthan	place	0	0	1	1
+rec-012649	indicvoices	hajipur	Hajipur	place	1	1	1	1
+rec-012649	indicvoices	hajipur	Hajipur	place	1	1	1	1
+rec-012887	indicvoices	jammu	Jammu	organisation	1	1	1	1
+rec-012887	indicvoices	kashmir	Kashmir Gramin Bank	organisation	1	1	1	1
+rec-012887	indicvoices	gramin	Kashmir Gramin Bank	organisation	0	0	0	1
+rec-012887	indicvoices	bank	Kashmir Gramin Bank	organisation	1	1	1	1
+rec-012893	indicvoices	south	South Indian Bank	organisation	1	1	1	1
+rec-012893	indicvoices	indian	South Indian Bank	organisation	1	1	1	1
+rec-012893	indicvoices	bank	South Indian Bank	organisation	1	1	1	1
+rec-012893	indicvoices	jio	Jio Payments Bank	organisation	0	0	1	1
+rec-012893	indicvoices	payments	Jio Payments Bank	organisation	0	1	1	1
+rec-012893	indicvoices	bank	Jio Payments Bank	organisation	1	1	1	1
+rec-012982	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-012982	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-012982	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-012982	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-012982	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-013050	indicvoices	covovax	Covovax	product or brand	0	1	0	1
+rec-013122	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-013122	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-013122	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-013122	indicvoices	bluetooth	Bluetooth	product or brand	1	1	1	1
+rec-013127	indicvoices	payaswini	Payaswini Dixit	person	0	1	0	1
+rec-013127	indicvoices	dixit	Payaswini Dixit	person	1	1	1	1
+rec-013578	indicvoices	bhakti	Bhakti Hatwal	person	1	1	1	1
+rec-013578	indicvoices	hatwal	Bhakti Hatwal	person	1	1	1	1
+rec-013578	indicvoices	amazon	Amazon Pay	organisation	0	1	0	1
+rec-013578	indicvoices	pay	Amazon Pay	organisation	0	1	0	1
+rec-013730	indicvoices	amritsar	Amritsar	place	1	1	1	1
+rec-013810	indicvoices	piardo	Piardo	product or brand	0	1	1	1
+rec-013810	indicvoices	garden	Garden	product or brand	1	1	1	1
+rec-013810	indicvoices	mantra	Mantra	product or brand	1	0	1	1
+rec-013827	indicvoices	indian	Indian Overseas Bank	organisation	1	1	1	1
+rec-013827	indicvoices	overseas	Indian Overseas Bank	organisation	1	0	1	0
+rec-013827	indicvoices	bank	Indian Overseas Bank	organisation	1	1	1	1
+rec-013827	indicvoices	kush	Kush Mawda	person	0	0	0	0
+rec-013827	indicvoices	mawda	Kush Mawda	person	0	0	0	0
+rec-013890	indicvoices	astonish	Astonish	product or brand	0	1	0	1
+rec-013890	indicvoices	bergner	Bergner	product or brand	1	0	1	0
+rec-013890	indicvoices	sri	Sri Sri Tattva	product or brand	0	1	0	1
+rec-013890	indicvoices	sri	Sri Sri Tattva	product or brand	0	1	0	1
+rec-013890	indicvoices	tattva	Sri Sri Tattva	product or brand	1	1	1	1
+rec-013911	indicvoices	aadhaar	Aadhaar	product or brand	1	1	1	1
+rec-013911	indicvoices	aadhaar	Aadhaar	product or brand	1	1	1	1
+rec-013933	indicvoices	laxton	Laxton	product or brand	1	1	1	1
+rec-014070	indicvoices	amazon	Amazon Pay QR	organisation	1	1	1	1
+rec-014070	indicvoices	pay	Amazon Pay QR	organisation	1	0	1	1
+rec-014147	indicvoices	employees'	Employees' State Insurance	organisation	1	1	1	1
+rec-014147	indicvoices	state	Employees' State Insurance	organisation	1	1	1	1
+rec-014147	indicvoices	insurance	Employees' State Insurance	organisation	1	1	1	1
+rec-014256	indicvoices	cowin	CoWIN	organisation	0	0	1	0
+rec-014270	indicvoices	tata	Tata CLiQ	organisation	1	0	1	1
+rec-014270	indicvoices	cliq	Tata CLiQ	organisation	0	0	0	0
+rec-014414	indicvoices	cowin	CoWIN	organisation	1	0	1	1
+rec-014480	indicvoices	aadhaar	Aadhaar	product or brand	1	1	1	1
+rec-014480	indicvoices	aadhaar	Aadhaar	product or brand	1	1	1	1
+rec-014665	indicvoices	aadhaar	Aadhaar	product or brand	1	1	1	1
+rec-014665	indicvoices	aadhaar	Aadhaar	product or brand	1	1	1	1
+rec-015543	indicvoices	bihar	Bihar	place	1	1	1	1
+rec-015570	indicvoices	chhattisgarh	Chhattisgarh Rajya Gramin Bank	organisation	1	1	1	1
+rec-015570	indicvoices	rajya	Chhattisgarh Rajya Gramin Bank	organisation	0	0	0	1
+rec-015570	indicvoices	gramin	Chhattisgarh Rajya Gramin Bank	organisation	0	0	0	1
+rec-015570	indicvoices	bank	Chhattisgarh Rajya Gramin Bank	organisation	1	1	1	1
+rec-015570	indicvoices	riddhi	Riddhi Diwan	person	0	0	0	1
+rec-015570	indicvoices	diwan	Riddhi Diwan	person	0	1	0	1
+rec-015575	indicvoices	craftsvilla	Craftsvilla	organisation	0	0	0	0
+rec-015992	indicvoices	karur	Karur Vysya Bank	organisation	1	0	1	0
+rec-015992	indicvoices	vysya	Karur Vysya Bank	organisation	0	0	0	0
+rec-015992	indicvoices	bank	Karur Vysya Bank	organisation	1	1	1	1
+rec-015992	indicvoices	ola	Ola Money	organisation	1	1	1	1
+rec-015992	indicvoices	money	Ola Money	organisation	1	1	1	1
+rec-016367	indicvoices	kollam	Kollam	place	0	0	0	0
+rec-016700	indicvoices	kuber	Kuber Industries Disney	product or brand	1	1	1	1
+rec-016700	indicvoices	industries	Kuber Industries Disney	product or brand	1	1	1	1
+rec-016700	indicvoices	disney	Kuber Industries Disney	product or brand	1	1	1	1
+rec-016700	indicvoices	kores	Kores	product or brand	0	0	0	0
+rec-016700	indicvoices	voila	Voila	product or brand	0	0	0	0
+rec-016744	indicvoices	cowin	CoWIN	organisation	0	0	0	0

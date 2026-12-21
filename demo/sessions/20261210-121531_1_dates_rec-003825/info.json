@@ -1,0 +1,19 @@
+{
+ "session_id": "demo-121511",
+ "started": "2026-12-10T12:15:31",
+ "input": "1_dates_rec-003825.wav",
+ "input_sha256": "1131d720e8ecac388d8997e787b4dfd82234053b458bb92db7075496881eff89",
+ "server": "ws://127.0.0.1:18477/ws",
+ "output_device": "Headset (EarPods)",
+ "ear_mode": "both",
+ "playback_buffer_s": 0.12,
+ "hindi_seconds": 15.2,
+ "english_frames": 239,
+ "hindi_speech_starts_s": 0.0,
+ "english_sound_starts_s": 4.05,
+ "english_after_hindi_s": 4.05,
+ "english_after_hindi_model_s": 3.84,
+ "session_complete_after_input_end_s": 4.06,
+ "session_complete_received": true,
+ "playback_gaps": 1
+}

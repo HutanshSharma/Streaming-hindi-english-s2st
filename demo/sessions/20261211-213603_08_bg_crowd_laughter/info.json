@@ -1,0 +1,22 @@
+{
+ "session_id": "demo-213533",
+ "started": "2026-12-11T21:36:04",
+ "input": "08_bg_crowd_laughter.wav",
+ "input_sha256": "e67efe011a277c88b9fa1a86c03bc799199b33bb6f590a3eb45fbd3084f5b289",
+ "server": "ws://127.0.0.1:18477/ws",
+ "output_device": "Speaker (Realtek(R) Audio)",
+ "ear_mode": "both",
+ "playback_buffer_s": 0.12,
+ "hindi_seconds": 30.0,
+ "english_frames": 377,
+ "hindi_speech_starts_s": 0.0,
+ "english_sound_starts_s": 12.33,
+ "english_after_hindi_s": 12.33,
+ "english_after_hindi_model_s": 12.0,
+ "session_complete_after_input_end_s": 0.34,
+ "session_complete_received": true,
+ "playback_gaps": 3,
+ "connect_s": 0.28,
+ "text_stream_received": true,
+ "english_text": "I'll tell you later."
+}

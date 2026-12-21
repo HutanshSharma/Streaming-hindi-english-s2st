@@ -1,0 +1,3 @@
+{"update": 20, "gen_pairs": 32, "text_bleu": 49.18, "text_laal": 4.83, "first_word_lag": 3.68, "end_offset": 3.04, "words_vs_reference": 1.029, "ended_by_itself": 1.0}
+{"update": 40, "gen_pairs": 32, "text_bleu": 50.37, "text_laal": 4.93, "first_word_lag": 3.68, "end_offset": 2.88, "words_vs_reference": 1.047, "ended_by_itself": 1.0}
+{"update": 60, "gen_pairs": 32, "text_bleu": 52.36, "text_laal": 4.95, "first_word_lag": 3.68, "end_offset": 3.32, "words_vs_reference": 1.038, "ended_by_itself": 1.0}

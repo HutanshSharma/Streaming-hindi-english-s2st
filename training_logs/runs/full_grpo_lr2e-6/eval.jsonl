@@ -1,0 +1,2 @@
+{"update": 50, "gen_pairs": 64, "text_bleu": 47.93, "text_laal": 5.02, "first_word_lag": 3.66, "end_offset": 2.96, "words_vs_reference": 1.016, "ended_by_itself": 1.0}
+{"update": 100, "gen_pairs": 64, "text_bleu": 48.87, "text_laal": 4.93, "first_word_lag": 3.83, "end_offset": 3.2, "words_vs_reference": 1.023, "ended_by_itself": 1.0}

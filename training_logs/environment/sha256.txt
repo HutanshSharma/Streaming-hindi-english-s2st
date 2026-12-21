@@ -1,0 +1,8 @@
+56b359ad10f4676ed5f0cc68612a7bedb31c091c224bce068e0d9062b7aa1741  /home/user/pairdata/manifest.jsonl
+f62652641bfd44c487ae45fe7be9b5711efb859d3bfe13ea6b2715f257aa7767  /home/user/models/final/model.safetensors
+f3d9d92833dd212df2c5a1b84eb5cdb4a8b430914bdc7b2adc0ea784cf829e05  /home/user/models/final/config.json
+030931a2aae2e994faef43d195a2f880abec8f27870da73816d861da1945c73e  /home/user/models/sarvam-base/model.safetensors
+a99f354a6131034b688fc9f91c889dc10e7eeff96ce65e94447be33d1be325a5  /home/user/models/hibiki-zero/config.json
+09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50  /home/user/models/hibiki-zero/mimi-pytorch-e351c8d8@125.safetensors
+c22110fb855aa049e17346ea2e88355bdd664f06cbfd09948380ab5e85b39697  /home/user/models/hibiki-zero/tokenizer_spm_48k_multi6_2.model
+6d3363ccd7e061ee4429eeda27b56149e1652083a1dca1ca287664100170dfa5  /home/user/submission/2477.sqsh

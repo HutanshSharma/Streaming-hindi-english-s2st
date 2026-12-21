@@ -1,0 +1,152 @@
+=== checks, Tue Dec  1 23:55:28 UTC 2026
+all files are there
+=== pair set B, started Tue Dec  1 23:55:33 UTC 2026
+438 records listed, 0 already done, 438 to run
+GPU: NVIDIA H100 80GB HBM3
+32/438 records, last batch 24 s for 5.7 min of Hindi
+64/438 records, last batch 26 s for 6.2 min of Hindi
+96/438 records, last batch 27 s for 6.8 min of Hindi
+128/438 records, last batch 28 s for 7.6 min of Hindi
+160/438 records, last batch 29 s for 8.6 min of Hindi
+192/438 records, last batch 31 s for 9.6 min of Hindi
+224/438 records, last batch 34 s for 11.4 min of Hindi
+256/438 records, last batch 40 s for 14.4 min of Hindi
+288/438 records, last batch 45 s for 19.0 min of Hindi
+320/438 records, last batch 49 s for 22.9 min of Hindi
+352/438 records, last batch 51 s for 24.9 min of Hindi
+384/438 records, last batch 55 s for 26.8 min of Hindi
+416/438 records, last batch 59 s for 29.9 min of Hindi
+438/438 records, last batch 50 s for 21.6 min of Hindi
+{
+ "records_run_now": 438,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 547.7,
+ "hindi_audio_seconds": 12920.9
+}
+438 records in the run, 0 already transcribed, 438 to do
+Whisper large-v3 on cuda
+25/438 records, 10 s so far
+50/438 records, 20 s so far
+75/438 records, 31 s so far
+100/438 records, 41 s so far
+125/438 records, 52 s so far
+150/438 records, 65 s so far
+175/438 records, 77 s so far
+200/438 records, 91 s so far
+225/438 records, 107 s so far
+250/438 records, 128 s so far
+275/438 records, 156 s so far
+300/438 records, 189 s so far
+325/438 records, 223 s so far
+350/438 records, 256 s so far
+375/438 records, 290 s so far
+400/438 records, 328 s so far
+425/438 records, 365 s so far
+438/438 records, 386 s so far
+done: 232.4 min of English audio in 386 s; results in /mnt/localssd/user/eval_runs/full_sft_B_val/asr.jsonl
+=== pair set B, finished Wed Dec  2 00:11:57 UTC 2026
+=== pair set A, started Wed Dec  2 00:11:57 UTC 2026
+438 records listed, 0 already done, 438 to run
+GPU: NVIDIA H100 80GB HBM3
+32/438 records, last batch 24 s for 5.7 min of Hindi
+64/438 records, last batch 26 s for 6.2 min of Hindi
+96/438 records, last batch 27 s for 6.8 min of Hindi
+128/438 records, last batch 28 s for 7.6 min of Hindi
+160/438 records, last batch 29 s for 8.6 min of Hindi
+192/438 records, last batch 31 s for 9.6 min of Hindi
+224/438 records, last batch 34 s for 11.4 min of Hindi
+256/438 records, last batch 40 s for 14.4 min of Hindi
+288/438 records, last batch 45 s for 19.0 min of Hindi
+320/438 records, last batch 49 s for 22.9 min of Hindi
+352/438 records, last batch 51 s for 24.9 min of Hindi
+384/438 records, last batch 55 s for 26.8 min of Hindi
+416/438 records, last batch 59 s for 29.9 min of Hindi
+438/438 records, last batch 50 s for 21.6 min of Hindi
+{
+ "records_run_now": 438,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 547.5,
+ "hindi_audio_seconds": 12920.9
+}
+438 records in the run, 0 already transcribed, 438 to do
+Whisper large-v3 on cuda
+25/438 records, 10 s so far
+50/438 records, 20 s so far
+75/438 records, 31 s so far
+100/438 records, 42 s so far
+125/438 records, 53 s so far
+150/438 records, 65 s so far
+175/438 records, 77 s so far
+200/438 records, 91 s so far
+225/438 records, 106 s so far
+250/438 records, 127 s so far
+275/438 records, 154 s so far
+300/438 records, 185 s so far
+325/438 records, 220 s so far
+350/438 records, 254 s so far
+375/438 records, 289 s so far
+400/438 records, 327 s so far
+425/438 records, 365 s so far
+438/438 records, 385 s so far
+done: 236.9 min of English audio in 385 s; results in /mnt/localssd/user/eval_runs/full_sft_A_val/asr.jsonl
+=== pair set A, finished Wed Dec  2 00:28:17 UTC 2026
+
+speech                                 base        B        A
+bleu                                  27.53    34.27    38.59
+bleu_masked                           28.25    34.93    39.25
+acronym                               60.57     72.0    65.14
+amount                                84.65    88.12    95.05
+corrected value kept                   75.0     87.5     87.5
+digit string                          34.21    67.37    73.95
+month or weekday                      98.17    99.09    98.17
+name                                  75.83     75.4    80.43
+name, exact spelling                  67.27    67.27     70.8
+negations kept                        91.18    90.69    94.93
+number                                75.99    86.07    84.75
+questions kept                        66.04    42.14    47.17
+first_word_after_hindi_starts          3.91     2.31      3.3
+last_word_after_hindi_ends             2.48     1.71     2.46
+average_lag                            3.13     1.98     2.82
+laal                                   4.19     2.45      3.5
+extra_negations                          51       95       76
+
+text stream                            base        B        A
+bleu                                  28.35    37.66    42.31
+bleu_masked                            28.9    38.18    42.85
+acronym                               71.43    80.57    76.57
+amount                                91.58    94.06    98.02
+corrected value kept                   87.5    93.75    93.75
+digit string                          54.74    72.63    78.95
+month or weekday                      98.17    99.09    98.17
+name                                  80.43    83.74     89.3
+name, exact spelling                  73.69    80.43    86.31
+negations kept                        91.83    92.65     95.1
+number                                83.31    90.16     89.8
+questions kept                        72.96    77.36    83.02
+first_word_after_hindi_starts          4.29     2.64     3.65
+last_word_after_hindi_ends             1.92     1.58     2.35
+average_lag                            3.28     2.42     3.23
+laal                                   4.33     2.41     3.31
+extra_negations                          49       95       74
+
+ended by the model                      434      438      438

@@ -1,0 +1,96 @@
+415 records, 415 ended by the model's own end token
+
+== speech
+  BLEU (numbers in one form)               47.29   [46.03 to 48.63]   change +16.52
+  BLEU (numbers masked)                    47.87   [46.62 to 49.20]   change +16.30
+  acronym                                  71.43%  [62.69 to 79.35]  n=182   change +12.64
+  amount                                   97.69%  [94.92 to 99.48]  n=173   change +15.61
+  corrected value kept                     92.31%  [80.77 to 100.00]  n=26   change +3.85
+  digit string                             76.85%  [71.39 to 82.55]  n=324   change +40.43
+  month or weekday                         98.98%  [97.37 to 100.00]  n=196   change +0.51
+  name                                     77.01%  [73.46 to 80.33]  n=896   change +4.47
+  name, exact spelling                     69.20%  [65.57 to 72.89]  n=896   change +4.24
+  negations kept                           95.29%  [93.39 to 96.93]  n=573   change +4.37
+  number                                   85.62%  [80.50 to 90.30]  n=765   change +7.97
+  questions kept                           71.77%  [60.00 to 82.26]  n=124   change -1.08
+  average lag                               2.57 s [2.49 to 2.67]   change -0.45
+  first word after hindi starts             2.97 s [2.94 to 3.01]   change -0.90
+  laal                                      3.02 s [2.85 to 3.16]   change -0.89
+  last word after hindi ends                2.37 s [2.22 to 2.61]   change -0.10
+  negations added that the reference does not have: 44
+  clips written without any punctuation, left out of 'questions kept': 62
+
+== speech, team (109 records)
+  BLEU (numbers in one form)               52.02   [50.05 to 53.98]   change +27.16
+  BLEU (numbers masked)                    52.96   [50.99 to 54.71]   change +26.79
+  acronym                                  67.37%  [55.93 to 81.16]  n=95   change +11.58
+  amount                                   98.40%  [95.48 to 100.00]  n=125   change +20.80
+  corrected value kept                     95.45%  [85.71 to 100.00]  n=22   change +9.09
+  digit string                             79.44%  [73.84 to 86.12]  n=287   change +40.42
+  month or weekday                         99.34%  [97.93 to 100.00]  n=151   change +1.33
+  name                                     78.52%  [75.00 to 82.79]  n=582   change +5.32
+  name, exact spelling                     72.34%  [68.07 to 76.99]  n=582   change +6.88
+  negations kept                           96.91%  [94.70 to 98.95]  n=291   change +4.81
+  number                                   92.03%  [88.91 to 94.74]  n=464   change +12.50
+  questions kept                           66.67%  [25.00 to 100.00]  n=9   change +0.00
+  average lag                               2.55 s [2.22 to 2.73]   change -0.61
+  first word after hindi starts             3.01 s [2.95 to 3.05]   change -0.64
+  laal                                      5.11 s [4.69 to 5.53]   change -0.94
+  last word after hindi ends                2.32 s [1.97 to 2.59]   change -0.70
+  negations added that the reference does not have: 15
+
+== speech, indicvoices (287 records)
+  BLEU (numbers in one form)               42.96   [41.23 to 44.75]   change +10.08
+  BLEU (numbers masked)                    43.34   [41.52 to 45.24]   change +9.98
+  acronym                                  75.58%  [64.29 to 83.91]  n=86   change +13.95
+  amount                                   95.83%  [87.88 to 100.00]  n=48   change +2.08
+  corrected value kept                     75.00%  [0.00 to 100.00]  n=4   change -25.00
+  digit string                             56.76%  [37.50 to 75.00]  n=37   change +40.54
+  month or weekday                         97.78%  [93.10 to 100.00]  n=45   change -2.22
+  name                                     72.99%  [63.57 to 79.22]  n=274   change +4.01
+  name, exact spelling                     61.31%  [52.65 to 67.50]  n=274   change +0.00
+  negations kept                           93.91%  [91.24 to 96.72]  n=279   change +4.30
+  number                                   75.95%  [63.54 to 85.25]  n=291   change +1.04
+  questions kept                           72.17%  [57.14 to 84.21]  n=115   change -1.07
+  average lag                               2.57 s [2.43 to 2.68]   change -0.36
+  first word after hindi starts             2.96 s [2.93 to 3.01]   change -1.06
+  laal                                      2.72 s [2.64 to 2.83]   change -0.81
+  last word after hindi ends                2.39 s [2.23 to 2.65]   change +0.13
+  negations added that the reference does not have: 29
+  clips written without any punctuation, left out of 'questions kept': 60
+
+== speech, hiacc (19 records)
+  BLEU (numbers in one form)               59.02   [56.00 to 62.73]   change +6.60
+  BLEU (numbers masked)                    59.02   [56.00 to 62.73]   change +6.60
+  acronym                                 100.00%  [100.00 to 100.00]  n=1   change +0.00
+  name                                     82.50%  [61.11 to 96.77]  n=40   change -5.00
+  name, exact spelling                     77.50%  [52.17 to 93.75]  n=40   change -5.00
+  negations kept                           66.67%  [50.00 to 100.00]  n=3   change -33.33
+  number                                   70.00%  [25.00 to 92.86]  n=10   change +0.00
+  average lag                               2.84 s [2.53 to 3.07]   change -0.67
+  first word after hindi starts             2.98 s [2.87 to 3.14]   change -0.69
+  laal                                      2.77 s [2.44 to 3.51]   change -0.98
+  last word after hindi ends                2.36 s [1.32 to 3.08]   change -0.32
+  negations added that the reference does not have: 0
+  clips written without any punctuation, left out of 'questions kept': 2
+
+== text stream
+  BLEU (numbers in one form)               50.77   [49.43 to 52.24]   change +19.14
+  BLEU (numbers masked)                    51.14   [49.76 to 52.58]   change +18.95
+  acronym                                  84.62%  [77.96 to 90.86]  n=182   change +21.98
+  amount                                   99.42%  [98.00 to 100.00]  n=173   change +5.20
+  corrected value kept                     96.15%  [87.50 to 100.00]  n=26   change +3.84
+  digit string                             86.73%  [82.20 to 90.94]  n=324   change +28.09
+  month or weekday                         99.49%  [98.40 to 100.00]  n=196   change +0.51
+  name                                     89.29%  [86.79 to 91.73]  n=896   change +10.61
+  name, exact spelling                     86.72%  [83.67 to 89.38]  n=896   change +13.06
+  negations kept                           97.21%  [95.80 to 98.42]  n=573   change +6.29
+  number                                   95.03%  [93.23 to 96.76]  n=765   change +10.72
+  questions kept                           86.45%  [78.81 to 93.79]  n=155   change +7.74
+  average lag                               2.94 s [2.87 to 3.04]   change -0.22
+  first word after hindi starts             3.31 s [3.28 to 3.35]   change -0.96
+  laal                                      3.00 s [2.87 to 3.12]   change -1.07
+  last word after hindi ends                2.23 s [2.09 to 2.47]   change +0.20
+  negations added that the reference does not have: 45
+
+written: /mnt/localssd/user/eval_runs/grpo3_t05k25_test/scores.json and entity_errors.csv (451 entities not found)

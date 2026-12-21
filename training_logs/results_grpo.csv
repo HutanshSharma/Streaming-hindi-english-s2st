@@ -1,0 +1,5 @@
+name,round,score,text_bleu,text_laal,first_word_lag,end_offset,words_vs_reference,ended_by_itself,dev_loss,dev_text_words,dev_semantic,dev_acoustic,variant,method,lr,alpha,steps,run
+alpha0.3,1,42.46,52.36,4.95,3.68,3.32,1.038,1.0,,,,,A,lora,2e-06,0.3,60,/mnt/localssd/user/ft_work/runs/find_grpo_alpha0.3
+alpha0.5_lr1e-5,1,41.83,52.91,5.54,3.94,3.44,1.016,1.0,,,,,A,lora,1e-05,0.5,60,/mnt/localssd/user/ft_work/runs/find_grpo_alpha0.5_lr1e-5
+alpha0.7,1,41.33,51.09,4.88,3.71,2.84,1.029,1.0,,,,,A,lora,2e-06,0.7,60,/mnt/localssd/user/ft_work/runs/find_grpo_alpha0.7
+alpha0.5,1,38.72,48.94,5.11,3.71,3.04,1.043,1.0,,,,,A,lora,2e-06,0.5,60,/mnt/localssd/user/ft_work/runs/find_grpo_alpha0.5

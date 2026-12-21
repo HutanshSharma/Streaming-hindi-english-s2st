@@ -1,0 +1,51 @@
+# One environment runs everything in this folder: rebuild.py and every stage it calls, and the alignment
+# pipeline on its own.
+#
+#     python -m venv .venv            (then activate it)
+#     pip install -r requirements.txt
+#
+# Also needed on PATH: ffmpeg and ffprobe (built with 8.0.1; any recent build works).
+#
+# The versions are the ones the alignment pipeline made the dataset with. The stages were built with Python 3.10
+# (stitching) and 3.11 (alignment); the whole rebuild was verified again with this file on Python 3.12, Windows 11.
+
+# torch and torchaudio come from PyTorch's own index: CUDA 12.6 builds. For another CUDA version change cu126 in
+# the next line; without the line, pip takes the default build from PyPI.
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.12.1
+torchaudio==2.11.0
+
+transformers==4.52.4
+huggingface-hub==0.33.0
+numpy==2.1.3
+scipy==1.15.3
+soundfile==0.13.1
+soxr==1.1.0
+onnxruntime==1.26.0
+uroman==1.3.1.1
+# stitching (fetch.py reads the corpus shards with it)
+pyarrow==20.0.0
+# the translation step, used when a transcript comes without English: Sarvam-Translate in 4-bit
+sentencepiece==0.2.3
+sacremoses==0.2.0
+bitsandbytes==0.50.2
+accelerate==1.15.0
+# import_batches --match-by-content only
+scikit-learn>=1.3
+
+# The original from-corpora steps of indic_dataset_stitching (plan.py: chunk selection; gate.py: the speech and
+# one-speaker measurements). rebuild.py does not run them, because their results are archived, but they are
+# installed so that every script in the folder runs from this one environment. The published build made its gate
+# measurements with torch 2.14.1; on the torch pinned above a re-run of gate.py may give slightly different numbers.
+pandas==2.3.3
+silero-vad==6.2.3
+speechbrain==1.1.2
+
+# Recommended as a second command, because it can fail where there is no C++ compiler:
+#
+#     pip install indictranstoolkit==1.1.1
+#
+# It is the fallback translator's helper (IndicTrans2), used only when a translated line is left in another script
+# or misses a spoken fraction. It builds a small C extension (on Windows it needs the Microsoft C++ Build Tools).
+# It is kept out of the list above so that a failed build cannot stop the whole install; everything else runs
+# without it.

@@ -1,0 +1,10 @@
+{"update": 50, "gen_pairs": 64, "text_bleu": 49.09, "text_laal": 4.6, "first_word_lag": 3.62, "end_offset": 3.04, "words_vs_reference": 1.018, "ended_by_itself": 1.0}
+{"update": 100, "gen_pairs": 64, "text_bleu": 49.5, "text_laal": 4.53, "first_word_lag": 3.41, "end_offset": 2.64, "words_vs_reference": 1.016, "ended_by_itself": 1.0}
+{"update": 150, "gen_pairs": 64, "text_bleu": 49.29, "text_laal": 4.49, "first_word_lag": 3.37, "end_offset": 2.84, "words_vs_reference": 1.029, "ended_by_itself": 1.0}
+{"update": 200, "gen_pairs": 64, "text_bleu": 48.98, "text_laal": 4.42, "first_word_lag": 3.33, "end_offset": 2.48, "words_vs_reference": 1.022, "ended_by_itself": 1.0}
+{"update": 250, "gen_pairs": 64, "text_bleu": 49.46, "text_laal": 4.39, "first_word_lag": 3.33, "end_offset": 2.68, "words_vs_reference": 1.016, "ended_by_itself": 1.0}
+{"update": 300, "gen_pairs": 64, "text_bleu": 48.78, "text_laal": 4.38, "first_word_lag": 3.27, "end_offset": 2.48, "words_vs_reference": 1.014, "ended_by_itself": 1.0}
+{"update": 350, "gen_pairs": 64, "text_bleu": 49.86, "text_laal": 4.29, "first_word_lag": 3.25, "end_offset": 2.72, "words_vs_reference": 1.016, "ended_by_itself": 1.0}
+{"update": 400, "gen_pairs": 64, "text_bleu": 49.47, "text_laal": 4.28, "first_word_lag": 3.19, "end_offset": 2.28, "words_vs_reference": 1.012, "ended_by_itself": 1.0}
+{"update": 450, "gen_pairs": 64, "text_bleu": 49.25, "text_laal": 4.24, "first_word_lag": 3.22, "end_offset": 2.32, "words_vs_reference": 1.015, "ended_by_itself": 1.0}
+{"update": 500, "gen_pairs": 64, "text_bleu": 50.3, "text_laal": 4.11, "first_word_lag": 3.22, "end_offset": 2.52, "words_vs_reference": 1.026, "ended_by_itself": 1.0}

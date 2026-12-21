@@ -1,0 +1,123 @@
+=== junk clip test starts Thu Dec  3 08:18:12 UTC 2026
+full_grpo3_A_val     28 junk clips
+grpo3_t05k50_val     4 junk clips
+grpo3_t08k25_val     5 junk clips
+grpo3_t05k25_val     1 junk clips
+grpo3_t065k25_val    4 junk clips
+clips to run again: 38
+=== junk_default_seed1 starts Thu Dec  3 08:18:12 UTC 2026
+38 records listed, 0 already done, 38 to run
+GPU: NVIDIA H100 80GB HBM3
+32/38 records, last batch 56 s for 19.2 min of Hindi
+38/38 records, last batch 31 s for 5.9 min of Hindi
+{
+ "records_run_now": 38,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 1,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 87.2,
+ "hindi_audio_seconds": 1503.8
+}
+=== junk_default_seed1 done Thu Dec  3 08:19:50 UTC 2026
+=== junk_t05k25_seed1 starts Thu Dec  3 08:19:50 UTC 2026
+38 records listed, 0 already done, 38 to run
+GPU: NVIDIA H100 80GB HBM3
+32/38 records, last batch 56 s for 19.2 min of Hindi
+38/38 records, last batch 31 s for 5.9 min of Hindi
+{
+ "records_run_now": 38,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.5,
+  "top_k": 250,
+  "top_k_text": 25
+ },
+ "seed": 1,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 87.4,
+ "hindi_audio_seconds": 1503.8
+}
+=== junk_t05k25_seed1 done Thu Dec  3 08:21:29 UTC 2026
+=== junk_t05k25_seed2 starts Thu Dec  3 08:21:29 UTC 2026
+38 records listed, 0 already done, 38 to run
+GPU: NVIDIA H100 80GB HBM3
+32/38 records, last batch 56 s for 19.2 min of Hindi
+38/38 records, last batch 31 s for 5.9 min of Hindi
+{
+ "records_run_now": 38,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.5,
+  "top_k": 250,
+  "top_k_text": 25
+ },
+ "seed": 2,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 87.2,
+ "hindi_audio_seconds": 1503.8
+}
+=== junk_t05k25_seed2 done Thu Dec  3 08:23:07 UTC 2026
+=== junk_t05k25_seed3 starts Thu Dec  3 08:23:07 UTC 2026
+38 records listed, 0 already done, 38 to run
+GPU: NVIDIA H100 80GB HBM3
+32/38 records, last batch 56 s for 19.2 min of Hindi
+38/38 records, last batch 31 s for 5.9 min of Hindi
+{
+ "records_run_now": 38,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.5,
+  "top_k": 250,
+  "top_k_text": 25
+ },
+ "seed": 3,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 87.2,
+ "hindi_audio_seconds": 1503.8
+}
+=== junk_t05k25_seed3 done Thu Dec  3 08:24:45 UTC 2026
+
+JUNK = junk text in that run, . = clean.  First columns: the earlier runs (seed 42).  Last columns: the new runs.
+clip               def     .5k50     .5k25    .65k25     .8k25    def s1  .5k25 s1  .5k25 s2  .5k25 s3
+rec-001385       JUNK        .         .         .         .         .         .         .         .  
+rec-002055       JUNK        .         .         .         .         .         .         .         .  
+rec-002358         .         .         .       JUNK        .       JUNK        .         .         .  
+rec-003962       JUNK        .         .         .         .         .         .         .         .  
+rec-013151         .       JUNK        .         .         .         .         .         .         .  
+rec-013209       JUNK      JUNK        .         .         .         .         .         .         .  
+rec-013330       JUNK        .         .         .         .         .         .         .         .  
+rec-013470       JUNK        .         .       JUNK        .         .         .         .         .  
+rec-014444       JUNK        .         .         .         .         .         .         .         .  
+rec-015041       JUNK      JUNK        .         .         .       JUNK        .         .         .  
+rec-015241         .         .         .         .       JUNK        .         .         .         .  
+rec-015291       JUNK        .         .         .         .         .       JUNK        .         .  
+rec-015978         .         .         .         .       JUNK        .         .         .         .  
+rec-016179       JUNK        .         .         .         .         .         .         .         .  
+rec-016253       JUNK        .         .         .         .       JUNK        .       JUNK        .  
+rec-016896         .         .         .         .       JUNK      JUNK        .         .         .  
+junk clips          28         4         1         4         5         8         1         1         1
+clips run           38        38        38        38        38        38        38        38        38
+
+at 0.5 / 25: clips with junk in at least one of the 3 new seeds: 3 of 38
+
+the junk at 0.5 / 25 in the new runs, with the words around it:
+  .5k25 s1  rec-015291: ...tricted government institutions that offer programmes indorf<|im_sp_17|> C B L E?...
+  .5k25 s2  rec-016253: ...een as the date of birth. And ICICIarrell behaviour metresby� Klubationary� apologisement....
+=== junk clip test finished Thu Dec  3 08:24:45 UTC 2026

@@ -1,0 +1,160 @@
+{
+ "person": {
+  "n": 324,
+  "speech": {
+   "base": 77.78,
+   "supA": 88.58,
+   "final": 84.26
+  },
+  "speech_final_range95": [
+   79.4,
+   88.82
+  ],
+  "text": {
+   "base": 83.02,
+   "supA": 91.67,
+   "final": 92.59
+  },
+  "missed_speech": {
+   "base": 72,
+   "supA": 37,
+   "final": 51
+  },
+  "final_missed_by_source": {
+   "indicvoices": 9,
+   "hiacc": 6,
+   "team": 36
+  }
+ },
+ "place": {
+  "n": 240,
+  "speech": {
+   "base": 78.33,
+   "supA": 76.25,
+   "final": 76.67
+  },
+  "speech_final_range95": [
+   69.35,
+   83.19
+  ],
+  "text": {
+   "base": 83.75,
+   "supA": 91.25,
+   "final": 89.17
+  },
+  "missed_speech": {
+   "base": 52,
+   "supA": 57,
+   "final": 56
+  },
+  "final_missed_by_source": {
+   "indicvoices": 26,
+   "team": 30
+  }
+ },
+ "organisation": {
+  "n": 271,
+  "speech": {
+   "base": 58.3,
+   "supA": 71.22,
+   "final": 66.42
+  },
+  "speech_final_range95": [
+   60.07,
+   73.05
+  ],
+  "text": {
+   "base": 66.79,
+   "supA": 83.76,
+   "final": 85.24
+  },
+  "missed_speech": {
+   "base": 113,
+   "supA": 78,
+   "final": 91
+  },
+  "final_missed_by_source": {
+   "indicvoices": 33,
+   "team": 58
+  }
+ },
+ "product or brand": {
+  "n": 48,
+  "speech": {
+   "base": 85.42,
+   "supA": 77.08,
+   "final": 87.5
+  },
+  "speech_final_range95": [
+   76.79,
+   96.08
+  ],
+  "text": {
+   "base": 87.5,
+   "supA": 81.25,
+   "final": 89.58
+  },
+  "missed_speech": {
+   "base": 7,
+   "supA": 11,
+   "final": 6
+  },
+  "final_missed_by_source": {
+   "hiacc": 1,
+   "indicvoices": 4,
+   "team": 1
+  }
+ },
+ "other": {
+  "n": 13,
+  "speech": {
+   "base": 84.62,
+   "supA": 84.62,
+   "final": 84.62
+  },
+  "speech_final_range95": [
+   63.64,
+   100.0
+  ],
+  "text": {
+   "base": 92.31,
+   "supA": 84.62,
+   "final": 92.31
+  },
+  "missed_speech": {
+   "base": 2,
+   "supA": 2,
+   "final": 2
+  },
+  "final_missed_by_source": {
+   "indicvoices": 2
+  }
+ },
+ "all names": {
+  "n": 896,
+  "speech": {
+   "base": 72.54,
+   "supA": 79.35,
+   "final": 77.01
+  },
+  "speech_final_range95": [
+   73.83,
+   80.5
+  ],
+  "text": {
+   "base": 78.68,
+   "supA": 88.5,
+   "final": 89.29
+  },
+  "missed_speech": {
+   "base": 246,
+   "supA": 185,
+   "final": 206
+  },
+  "final_missed_by_source": {
+   "indicvoices": 74,
+   "hiacc": 7,
+   "team": 125
+  }
+ }
+}

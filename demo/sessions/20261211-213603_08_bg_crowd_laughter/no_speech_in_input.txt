@@ -1,0 +1,1 @@
+The input is crowd noise only (Silero VAD finds no speech), so there is nothing to translate and no lag to report.

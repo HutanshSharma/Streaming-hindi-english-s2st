@@ -1,0 +1,33 @@
+{
+  "endpoint": "https://api.sarvam.ai/text-to-speech",
+  "request_settings": {
+    "model": "bulbul:v3",
+    "speaker": "shubh",
+    "language_code": "en-IN",
+    "speech_sample_rate": 24000,
+    "pace": 1.0,
+    "temperature": 0.6
+  },
+  "request_text": "one English sentence (en_text of one manifest sentence) per request",
+  "output_audio": "WAV, 24000 Hz, mono, 16-bit",
+  "fixed_by_problem_statement": ["model", "speaker", "language_code", "speech_sample_rate"],
+  "chosen_by_us": {
+    "pace": "1.0: steadier between takes than 0.9 (6.7 % against 9.7 % length difference) and 0.59 s shorter per line (bulbul_temp_test.py); 4.42 words per voiced second against the base model's 4.34",
+    "temperature": "0.6: no clear difference between temperatures on 240 test clips, 22 word edits of 4,872 words in all (bulbul_temp_test.py, bulbul_analyze.py)"
+  },
+  "full_run": {
+    "finished": "2026-11-30",
+    "records": 19916,
+    "sentences": 71747,
+    "failed": 0,
+    "audio_hours": 93.95,
+    "characters_billed": 6525211,
+    "clips_with_these_settings": 71747
+  },
+  "redone_clips": {
+    "script": "resynth_tts.py",
+    "first_redo": 76,
+    "second_redo": 14,
+    "settings": "same text and settings as the full run; a new request gives a new take"
+  }
+}

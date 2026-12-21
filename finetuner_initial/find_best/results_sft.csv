@@ -1,0 +1,8 @@
+name,round,score,text_bleu,text_laal,first_word_lag,end_offset,words_vs_reference,ended_by_itself,dev_loss,dev_text_words,dev_semantic,dev_acoustic,variant,method,lr,alpha,steps,run
+D,2,34.68,47.32,6.32,5.03,3.88,1.009,1.0,1.5781,0.5815,1.0613,2.107,D,lora,0.0001,,500,<work>/runs/find_sft_D
+lr1e-4,1,32.41,42.23,4.91,3.73,3.2,1.042,0.984,1.6806,0.6356,1.118,2.1916,A,lora,0.0001,,500,<work>/runs/find_sft_lr1e-4
+B,2,32.2,39.7,3.75,2.64,1.8,1.061,1.0,1.7618,0.7026,1.1487,2.2551,B,lora,0.0001,,500,<work>/runs/find_sft_B
+lr3e-5,1,31.47,41.19,4.86,3.68,2.76,1.033,1.0,1.7501,0.6847,1.1545,2.2426,A,lora,3e-05,,500,<work>/runs/find_sft_lr3e-5
+lr1e-5,1,30.25,39.51,4.63,3.61,3.2,1.035,0.984,1.8507,0.7582,1.2072,2.3113,A,lora,1e-05,,500,<work>/runs/find_sft_lr1e-5
+lr3e-6,1,23.02,32.48,4.73,3.7,2.52,1.039,1.0,2.0282,0.8798,1.304,2.4329,A,lora,3e-06,,500,<work>/runs/find_sft_lr3e-6
+lr1e-6,1,9.82,19.98,5.08,4.16,1.84,1.028,0.984,2.3143,1.0833,1.4505,2.6557,A,lora,1e-06,,500,<work>/runs/find_sft_lr1e-6

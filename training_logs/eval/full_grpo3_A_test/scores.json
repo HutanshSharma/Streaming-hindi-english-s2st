@@ -1,0 +1,445 @@
+{
+ "records": 415,
+ "run": "full_grpo3_A_test",
+ "speech": {
+  "bleu": {
+   "value": 45.22,
+   "low": 43.94,
+   "high": 46.62
+  },
+  "bleu_masked": {
+   "value": 45.8,
+   "low": 44.5,
+   "high": 47.24
+  },
+  "entity:acronym": {
+   "value": 71.98,
+   "low": 63.13,
+   "high": 80.0,
+   "count": 182
+  },
+  "entity:amount": {
+   "value": 93.06,
+   "low": 89.31,
+   "high": 96.25,
+   "count": 173
+  },
+  "entity:corrected value kept": {
+   "value": 92.31,
+   "low": 80.0,
+   "high": 100.0,
+   "count": 26
+  },
+  "entity:digit string": {
+   "value": 75.0,
+   "low": 69.23,
+   "high": 80.48,
+   "count": 324
+  },
+  "entity:month or weekday": {
+   "value": 98.98,
+   "low": 97.35,
+   "high": 100.0,
+   "count": 196
+  },
+  "entity:name": {
+   "value": 75.11,
+   "low": 70.91,
+   "high": 78.77,
+   "count": 896
+  },
+  "entity:name, exact spelling": {
+   "value": 66.85,
+   "low": 62.76,
+   "high": 70.79,
+   "count": 896
+  },
+  "entity:negations kept": {
+   "value": 93.54,
+   "low": 91.3,
+   "high": 95.46,
+   "count": 573
+  },
+  "entity:number": {
+   "value": 85.23,
+   "low": 80.13,
+   "high": 89.47,
+   "count": 765
+  },
+  "entity:questions kept": {
+   "value": 77.78,
+   "low": 69.37,
+   "high": 85.71,
+   "count": 108
+  },
+  "lag:first_word_after_hindi_starts": {
+   "value": 2.85,
+   "low": 2.83,
+   "high": 2.88
+  },
+  "lag:last_word_after_hindi_ends": {
+   "value": 2.21,
+   "low": 2.06,
+   "high": 2.38
+  },
+  "lag:average_lag": {
+   "value": 2.51,
+   "low": 2.41,
+   "high": 2.62
+  },
+  "lag:laal": {
+   "value": 2.95,
+   "low": 2.78,
+   "high": 3.07
+  },
+  "extra_negations": 45,
+  "unpunctuated_clips": 72
+ },
+ "speech, team (109 records)": {
+  "bleu": {
+   "value": 50.92,
+   "low": 48.94,
+   "high": 52.53
+  },
+  "bleu_masked": {
+   "value": 51.86,
+   "low": 49.82,
+   "high": 53.5
+  },
+  "entity:acronym": {
+   "value": 73.68,
+   "low": 59.46,
+   "high": 85.26,
+   "count": 95
+  },
+  "entity:amount": {
+   "value": 92.8,
+   "low": 88.54,
+   "high": 96.55,
+   "count": 125
+  },
+  "entity:corrected value kept": {
+   "value": 90.91,
+   "low": 75.86,
+   "high": 100.0,
+   "count": 22
+  },
+  "entity:digit string": {
+   "value": 80.14,
+   "low": 74.27,
+   "high": 85.35,
+   "count": 287
+  },
+  "entity:month or weekday": {
+   "value": 99.34,
+   "low": 97.44,
+   "high": 100.0,
+   "count": 151
+  },
+  "entity:name": {
+   "value": 79.38,
+   "low": 75.29,
+   "high": 84.44,
+   "count": 582
+  },
+  "entity:name, exact spelling": {
+   "value": 70.62,
+   "low": 65.68,
+   "high": 74.95,
+   "count": 582
+  },
+  "entity:negations kept": {
+   "value": 93.47,
+   "low": 90.55,
+   "high": 96.66,
+   "count": 291
+  },
+  "entity:number": {
+   "value": 92.03,
+   "low": 88.78,
+   "high": 94.74,
+   "count": 464
+  },
+  "entity:questions kept": {
+   "value": 66.67,
+   "low": 25.0,
+   "high": 100.0,
+   "count": 9
+  },
+  "lag:first_word_after_hindi_starts": {
+   "value": 2.84,
+   "low": 2.81,
+   "high": 2.94
+  },
+  "lag:last_word_after_hindi_ends": {
+   "value": 2.09,
+   "low": 1.72,
+   "high": 2.4
+  },
+  "lag:average_lag": {
+   "value": 2.46,
+   "low": 2.29,
+   "high": 2.62
+  },
+  "lag:laal": {
+   "value": 5.14,
+   "low": 4.72,
+   "high": 5.53
+  },
+  "extra_negations": 13,
+  "unpunctuated_clips": 0
+ },
+ "speech, indicvoices (287 records)": {
+  "bleu": {
+   "value": 39.92,
+   "low": 37.66,
+   "high": 41.73
+  },
+  "bleu_masked": {
+   "value": 40.3,
+   "low": 38.07,
+   "high": 42.03
+  },
+  "entity:acronym": {
+   "value": 69.77,
+   "low": 57.58,
+   "high": 78.85,
+   "count": 86
+  },
+  "entity:amount": {
+   "value": 93.75,
+   "low": 86.49,
+   "high": 100.0,
+   "count": 48
+  },
+  "entity:corrected value kept": {
+   "value": 100.0,
+   "low": 100.0,
+   "high": 100.0,
+   "count": 4
+  },
+  "entity:digit string": {
+   "value": 35.14,
+   "low": 18.75,
+   "high": 48.39,
+   "count": 37
+  },
+  "entity:month or weekday": {
+   "value": 97.78,
+   "low": 93.1,
+   "high": 100.0,
+   "count": 45
+  },
+  "entity:name": {
+   "value": 64.96,
+   "low": 54.7,
+   "high": 74.64,
+   "count": 274
+  },
+  "entity:name, exact spelling": {
+   "value": 56.93,
+   "low": 48.03,
+   "high": 65.81,
+   "count": 274
+  },
+  "entity:negations kept": {
+   "value": 93.91,
+   "low": 90.12,
+   "high": 96.49,
+   "count": 279
+  },
+  "entity:number": {
+   "value": 74.91,
+   "low": 63.72,
+   "high": 85.0,
+   "count": 291
+  },
+  "entity:questions kept": {
+   "value": 78.79,
+   "low": 70.41,
+   "high": 87.23,
+   "count": 99
+  },
+  "lag:first_word_after_hindi_starts": {
+   "value": 2.85,
+   "low": 2.83,
+   "high": 2.89
+  },
+  "lag:last_word_after_hindi_ends": {
+   "value": 2.26,
+   "low": 2.08,
+   "high": 2.41
+  },
+  "lag:average_lag": {
+   "value": 2.53,
+   "low": 2.4,
+   "high": 2.68
+  },
+  "lag:laal": {
+   "value": 2.61,
+   "low": 2.56,
+   "high": 2.72
+  },
+  "extra_negations": 32,
+  "unpunctuated_clips": 70
+ },
+ "speech, hiacc (19 records)": {
+  "bleu": {
+   "value": 59.23,
+   "low": 54.4,
+   "high": 64.06
+  },
+  "bleu_masked": {
+   "value": 59.23,
+   "low": 54.4,
+   "high": 64.06
+  },
+  "entity:acronym": {
+   "value": 100.0,
+   "low": 100.0,
+   "high": 100.0,
+   "count": 1
+  },
+  "entity:name": {
+   "value": 82.5,
+   "low": 69.77,
+   "high": 93.75,
+   "count": 40
+  },
+  "entity:name, exact spelling": {
+   "value": 80.0,
+   "low": 67.57,
+   "high": 92.31,
+   "count": 40
+  },
+  "entity:negations kept": {
+   "value": 66.67,
+   "low": 50.0,
+   "high": 100.0,
+   "count": 3
+  },
+  "entity:number": {
+   "value": 70.0,
+   "low": 25.0,
+   "high": 92.86,
+   "count": 10
+  },
+  "lag:first_word_after_hindi_starts": {
+   "value": 2.85,
+   "low": 2.75,
+   "high": 2.91
+  },
+  "lag:last_word_after_hindi_ends": {
+   "value": 2.49,
+   "low": 1.17,
+   "high": 2.82
+  },
+  "lag:average_lag": {
+   "value": 2.62,
+   "low": 2.42,
+   "high": 2.94
+  },
+  "lag:laal": {
+   "value": 2.64,
+   "low": 2.2,
+   "high": 3.16
+  },
+  "extra_negations": 0,
+  "unpunctuated_clips": 2
+ },
+ "text stream": {
+  "bleu": {
+   "value": 48.52,
+   "low": 47.12,
+   "high": 50.05
+  },
+  "bleu_masked": {
+   "value": 48.92,
+   "low": 47.47,
+   "high": 50.43
+  },
+  "entity:acronym": {
+   "value": 81.87,
+   "low": 74.89,
+   "high": 89.05,
+   "count": 182
+  },
+  "entity:amount": {
+   "value": 95.95,
+   "low": 92.65,
+   "high": 98.67,
+   "count": 173
+  },
+  "entity:corrected value kept": {
+   "value": 96.15,
+   "low": 87.5,
+   "high": 100.0,
+   "count": 26
+  },
+  "entity:digit string": {
+   "value": 81.79,
+   "low": 77.34,
+   "high": 86.24,
+   "count": 324
+  },
+  "entity:month or weekday": {
+   "value": 98.98,
+   "low": 97.35,
+   "high": 100.0,
+   "count": 196
+  },
+  "entity:name": {
+   "value": 86.38,
+   "low": 83.5,
+   "high": 89.24,
+   "count": 896
+  },
+  "entity:name, exact spelling": {
+   "value": 84.04,
+   "low": 80.95,
+   "high": 87.11,
+   "count": 896
+  },
+  "entity:negations kept": {
+   "value": 96.16,
+   "low": 94.48,
+   "high": 97.61,
+   "count": 573
+  },
+  "entity:number": {
+   "value": 93.33,
+   "low": 90.69,
+   "high": 95.63,
+   "count": 765
+  },
+  "entity:questions kept": {
+   "value": 87.1,
+   "low": 81.1,
+   "high": 92.64,
+   "count": 155
+  },
+  "lag:first_word_after_hindi_starts": {
+   "value": 3.21,
+   "low": 3.19,
+   "high": 3.23
+  },
+  "lag:last_word_after_hindi_ends": {
+   "value": 2.05,
+   "low": 1.9,
+   "high": 2.26
+  },
+  "lag:average_lag": {
+   "value": 2.86,
+   "low": 2.77,
+   "high": 2.96
+  },
+  "lag:laal": {
+   "value": 2.88,
+   "low": 2.76,
+   "high": 3.0
+  },
+  "extra_negations": 47,
+  "unpunctuated_clips": 0
+ },
+ "ended_by_model": 415
+}

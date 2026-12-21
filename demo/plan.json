@@ -1,0 +1,67 @@
+{
+ "text": "clips",
+ "cards": {
+  "intro": [
+   [
+    "Live Hindi → English speech translation",
+    38,
+    true,
+    "INK"
+   ],
+   [
+    "The English starts while the Hindi speaker is still talking.",
+    22,
+    false,
+    "INK"
+   ],
+   [
+    "Real sessions with our fine-tuned model running on one H100 GPU",
+    18,
+    false,
+    "MUTED"
+   ]
+  ],
+  "outro": [
+   [
+    "On 415 test clips from 38 unseen speakers",
+    32,
+    true,
+    "INK"
+   ],
+   [
+    "BLEU   30.8 → 47.3\nPhone, account and ID numbers fully right   36.4 % → 76.9 %\nLakh and crore amounts right   82.1 % → 97.7 %\nAverage lag behind the speaker   3.9 s → 3.0 s",
+    22,
+    false,
+    "INK"
+   ],
+   [
+    "Base model → our fine-tuned model, measured on the English speech with our own scorer.\nThe clips shown are selected examples. Hindi recordings: IndicVoices, AI4Bharat, CC BY 4.0.",
+    16,
+    false,
+    "MUTED"
+   ]
+  ]
+ },
+ "clips": [
+  {
+   "session": "sessions/20261211-121424_4_amounts_and_name_rec-013578",
+   "title": "Amounts and a name",
+   "note": "Two rupee amounts, a person's name and an app name"
+  },
+  {
+   "session": "sessions/20261211-121504_5_application_id_rec-013178",
+   "title": "An application ID, digit by digit",
+   "note": "Three letters, eleven digits, then four more"
+  },
+  {
+   "session": "sessions/20261210-121531_1_dates_rec-003825",
+   "title": "Five dates in a row",
+   "note": "Said one after another, translated as they come"
+  },
+  {
+   "session": "sessions/20261211-213603_08_bg_crowd_laughter",
+   "title": "30 seconds of loud crowd noise",
+   "note": "Laughter and chatter, no one speaking to it. The model stays quiet, apart from one stray phrase."
+  }
+ ]
+}

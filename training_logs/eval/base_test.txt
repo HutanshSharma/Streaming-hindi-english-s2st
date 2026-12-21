@@ -1,0 +1,96 @@
+415 records, 412 ended by the model's own end token
+
+== speech
+  BLEU (numbers in one form)               30.77   [29.56 to 32.02]
+  BLEU (numbers masked)                    31.57   [30.37 to 32.80]
+  acronym                                  58.79%  [48.37 to 68.09]  n=182
+  amount                                   82.08%  [75.39 to 88.28]  n=173
+  corrected value kept                     88.46%  [76.00 to 100.00]  n=26
+  digit string                             36.42%  [30.06 to 43.24]  n=324
+  month or weekday                         98.47%  [96.26 to 100.00]  n=196
+  name                                     72.54%  [68.42 to 76.50]  n=896
+  name, exact spelling                     64.96%  [60.85 to 68.88]  n=896
+  negations kept                           90.92%  [88.25 to 93.39]  n=573
+  number                                   77.65%  [72.11 to 82.63]  n=765
+  questions kept                           72.85%  [62.70 to 82.79]  n=151
+  average lag                               3.02 s [2.85 to 3.16]
+  first word after hindi starts             3.87 s [3.81 to 4.00]
+  laal                                      3.91 s [3.74 to 4.08]
+  last word after hindi ends                2.47 s [2.27 to 2.66]
+  negations added that the reference does not have: 49
+  clips written without any punctuation, left out of 'questions kept': 20
+
+== speech, team (109 records)
+  BLEU (numbers in one form)               24.86   [23.15 to 26.53]
+  BLEU (numbers masked)                    26.17   [24.39 to 27.83]
+  acronym                                  55.79%  [43.16 to 69.51]  n=95
+  amount                                   77.60%  [67.83 to 85.44]  n=125
+  corrected value kept                     86.36%  [70.59 to 100.00]  n=22
+  digit string                             39.02%  [32.99 to 45.58]  n=287
+  month or weekday                         98.01%  [95.30 to 100.00]  n=151
+  name                                     73.20%  [69.02 to 78.38]  n=582
+  name, exact spelling                     65.46%  [60.64 to 70.64]  n=582
+  negations kept                           92.10%  [88.59 to 95.44]  n=291
+  number                                   79.53%  [74.85 to 83.96]  n=464
+  questions kept                           66.67%  [25.00 to 100.00]  n=9
+  average lag                               3.16 s [2.75 to 3.33]
+  first word after hindi starts             3.65 s [3.51 to 3.80]
+  laal                                      6.05 s [5.64 to 6.44]
+  last word after hindi ends                3.02 s [2.48 to 3.39]
+  negations added that the reference does not have: 12
+
+== speech, indicvoices (287 records)
+  BLEU (numbers in one form)               32.88   [31.54 to 34.67]
+  BLEU (numbers masked)                    33.36   [31.91 to 35.18]
+  acronym                                  61.63%  [45.26 to 73.74]  n=86
+  amount                                   93.75%  [84.62 to 100.00]  n=48
+  corrected value kept                    100.00%  [100.00 to 100.00]  n=4
+  digit string                             16.22%  [3.33 to 29.55]  n=37
+  month or weekday                        100.00%  [100.00 to 100.00]  n=45
+  name                                     68.98%  [60.92 to 76.28]  n=274
+  name, exact spelling                     61.31%  [52.84 to 68.57]  n=274
+  negations kept                           89.61%  [84.82 to 93.16]  n=279
+  number                                   74.91%  [63.04 to 84.79]  n=291
+  questions kept                           73.24%  [60.77 to 81.62]  n=142
+  average lag                               2.93 s [2.74 to 3.07]
+  first word after hindi starts             4.02 s [3.85 to 4.16]
+  laal                                      3.53 s [3.24 to 3.70]
+  last word after hindi ends                2.26 s [1.85 to 2.43]
+  negations added that the reference does not have: 36
+  clips written without any punctuation, left out of 'questions kept': 18
+
+== speech, hiacc (19 records)
+  BLEU (numbers in one form)               52.42   [48.10 to 56.42]
+  BLEU (numbers masked)                    52.42   [48.10 to 56.42]
+  acronym                                 100.00%  [100.00 to 100.00]  n=1
+  name                                     87.50%  [69.57 to 100.00]  n=40
+  name, exact spelling                     82.50%  [59.62 to 100.00]  n=40
+  negations kept                          100.00%  [100.00 to 100.00]  n=3
+  number                                   70.00%  [25.00 to 92.86]  n=10
+  average lag                               3.51 s [3.25 to 3.69]
+  first word after hindi starts             3.67 s [3.50 to 4.06]
+  laal                                      3.75 s [3.23 to 3.97]
+  last word after hindi ends                2.68 s [2.24 to 2.91]
+  negations added that the reference does not have: 1
+  clips written without any punctuation, left out of 'questions kept': 2
+
+== text stream
+  BLEU (numbers in one form)               31.63   [30.45 to 32.89]
+  BLEU (numbers masked)                    32.19   [31.01 to 33.46]
+  acronym                                  62.64%  [52.53 to 72.16]  n=182
+  amount                                   94.22%  [90.51 to 97.28]  n=173
+  corrected value kept                     92.31%  [81.48 to 100.00]  n=26
+  digit string                             58.64%  [51.81 to 65.50]  n=324
+  month or weekday                         98.98%  [97.08 to 100.00]  n=196
+  name                                     78.68%  [75.22 to 82.18]  n=896
+  name, exact spelling                     73.66%  [69.97 to 77.43]  n=896
+  negations kept                           90.92%  [88.25 to 93.39]  n=573
+  number                                   84.31%  [79.15 to 88.73]  n=765
+  questions kept                           78.71%  [71.18 to 86.47]  n=155
+  average lag                               3.16 s [3.04 to 3.30]
+  first word after hindi starts             4.27 s [4.16 to 4.37]
+  laal                                      4.07 s [3.87 to 4.22]
+  last word after hindi ends                2.03 s [1.81 to 2.21]
+  negations added that the reference does not have: 47
+
+written: /mnt/localssd/user/eval_runs/base_test/scores.json and entity_errors.csv (735 entities not found)

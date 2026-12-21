@@ -1,0 +1,21 @@
+# Python packages of the scoring chain, at the versions on the training cluster where every score was made
+# (Python 3.10.12; training_logs/environment/pip_freeze.txt).
+#
+#     pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu128
+#     pip install -r eval/requirements.txt
+#
+# Which script needs what:
+#   score.py, make_split.py, make_hf_splits.py   standard library only
+#   text_audio_offset.py                         numpy
+#   transcribe_outputs.py                        faster-whisper (with ctranslate2 and av), numpy
+#   run_model.py                                 torch, moshi, hibiki-zero (a GPU)
+#
+# transcribe_outputs.py loads Whisper large-v3 (about 3 GB, downloaded by faster-whisper on first use) and runs it
+# on the GPU in float16 by default; --device cpu runs it in int8, much slower.
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+av==17.1.0
+numpy==2.2.6
+torch==2.9.1
+moshi==0.2.13
+hibiki-zero==0.0.4

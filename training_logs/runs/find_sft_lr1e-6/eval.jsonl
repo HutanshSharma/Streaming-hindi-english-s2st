@@ -1,0 +1,5 @@
+{"step": 100, "dev_loss": 3.4473, "dev_text": 1.5191, "dev_audio": 1.9281, "dev_text_words": 2.4575, "dev_text_pad": 0.3396, "dev_semantic": 1.7555, "dev_acoustic": 3.0801}
+{"step": 200, "dev_loss": 2.5837, "dev_text": 0.8766, "dev_audio": 1.7071, "dev_text_words": 1.3629, "dev_text_pad": 0.281, "dev_semantic": 1.5434, "dev_acoustic": 2.7993}
+{"step": 300, "dev_loss": 2.3836, "dev_text": 0.7439, "dev_audio": 1.6396, "dev_text_words": 1.1444, "dev_text_pad": 0.2615, "dev_semantic": 1.4807, "dev_acoustic": 2.7003}
+{"step": 400, "dev_loss": 2.3331, "dev_text": 0.7166, "dev_audio": 1.6165, "dev_text_words": 1.0992, "dev_text_pad": 0.2567, "dev_semantic": 1.4588, "dev_acoustic": 2.6684}
+{"step": 500, "dev_loss": 2.3143, "dev_text": 0.7067, "dev_audio": 1.6076, "dev_text_words": 1.0833, "dev_text_pad": 0.254, "dev_semantic": 1.4505, "dev_acoustic": 2.6557, "gen_pairs": 64, "text_bleu": 19.98, "text_laal": 5.08, "first_word_lag": 4.16, "end_offset": 1.84, "words_vs_reference": 1.028, "ended_by_itself": 0.984}

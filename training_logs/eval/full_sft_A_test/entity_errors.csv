@@ -1,0 +1,230 @@
+﻿record_id,source,kind,reference_value_not_found
+rec-000209,indicvoices,name,basoda
+rec-000209,indicvoices,name,ganj
+rec-000407,indicvoices,name,bhil
+rec-000407,indicvoices,name,congress
+rec-000407,indicvoices,name,jyotiraditya
+rec-000407,indicvoices,name,pichhda
+rec-000407,indicvoices,name,scindia
+rec-000407,indicvoices,name,tomar
+rec-000407,indicvoices,name,varg
+rec-000588,indicvoices,number,4
+rec-001089,indicvoices,name,come
+rec-001244,indicvoices,name,bjp
+rec-001244,indicvoices,name,muslim
+rec-001317,indicvoices,name,center
+rec-001317,indicvoices,name,nagar
+rec-001317,indicvoices,name,nigam
+rec-002571,indicvoices,name,begusarai
+rec-003048,indicvoices,number,30
+rec-003224,indicvoices,number,2009
+rec-003258,indicvoices,month or weekday,december
+rec-003258,indicvoices,month or weekday,september
+rec-003258,indicvoices,number,10
+rec-003258,indicvoices,number,15
+rec-003258,indicvoices,number,1997
+rec-003258,indicvoices,number,2004
+rec-003258,indicvoices,number,2010
+rec-003258,indicvoices,number,22
+rec-003283,indicvoices,name,suvi
+rec-003807,indicvoices,number,185461
+rec-003807,indicvoices,number,648275
+rec-003807,indicvoices,number,654816
+rec-003807,indicvoices,number,85426
+rec-003807,indicvoices,number,854373
+rec-003973,indicvoices,number,2003
+rec-004117,indicvoices,number,4
+rec-004272,indicvoices,name,begusarai
+rec-004291,indicvoices,number,2009
+rec-004491,indicvoices,acronym,op
+rec-004491,indicvoices,acronym,op
+rec-004491,indicvoices,name,sadar
+rec-004491,indicvoices,name,sadar
+rec-004680,indicvoices,acronym,dmca
+rec-004680,indicvoices,name,ayurveda
+rec-004680,indicvoices,name,institute
+rec-005249,indicvoices,number,14
+rec-005249,indicvoices,number,15
+rec-005249,indicvoices,number,2
+rec-005249,indicvoices,number,2
+rec-005249,indicvoices,number,20
+rec-005249,indicvoices,number,2009
+rec-005249,indicvoices,number,2012
+rec-005249,indicvoices,number,2015
+rec-005249,indicvoices,number,2018
+rec-005249,indicvoices,number,2020
+rec-005249,indicvoices,number,30
+rec-005249,indicvoices,number,4
+rec-005249,indicvoices,number,5
+rec-005249,indicvoices,number,5
+rec-005249,indicvoices,number,6
+rec-005249,indicvoices,number,7
+rec-005445,hiacc,name,batman
+rec-005447,hiacc,name,chintu
+rec-005447,hiacc,name,diya
+rec-005447,hiacc,name,diya
+rec-005447,hiacc,name,raju
+rec-005447,hiacc,name,veer
+rec-005447,hiacc,number,2
+rec-005493,hiacc,number,2
+rec-005497,hiacc,number,2
+rec-005503,hiacc,number,2
+rec-005513,hiacc,name,diya
+rec-005513,hiacc,name,raju
+rec-005513,hiacc,number,2
+rec-005629,indicvoices,acronym,cat
+rec-005739,indicvoices,amount,1000
+rec-005739,indicvoices,number,25000
+rec-006174,indicvoices,number,132
+rec-006174,indicvoices,number,5
+rec-006174,indicvoices,number,8
+rec-006214,indicvoices,name,devi
+rec-006214,indicvoices,name,kela
+rec-006214,indicvoices,name,narayan
+rec-006214,indicvoices,name,singh
+rec-006376,indicvoices,name,raj
+rec-006599,indicvoices,amount,40000
+rec-006792,indicvoices,name,kela
+rec-006792,indicvoices,name,pachnawa
+rec-006918,indicvoices,name,nagar
+rec-006918,indicvoices,name,vartman
+rec-007241,indicvoices,acronym,emi
+rec-007241,indicvoices,acronym,emi
+rec-007241,indicvoices,acronym,emi
+rec-007241,indicvoices,amount,1500
+rec-007241,indicvoices,number,25000
+rec-007314,indicvoices,number,1800
+rec-007463,indicvoices,name,national
+rec-007774,indicvoices,name,mandir
+rec-007774,indicvoices,name,vidya
+rec-007843,indicvoices,name,anvesh
+rec-008072,indicvoices,amount,5500
+rec-008072,indicvoices,number,10
+rec-008072,indicvoices,number,5500
+rec-008072,indicvoices,number,5500
+rec-008072,indicvoices,number,9000
+rec-008072,indicvoices,number,9000
+rec-008900,indicvoices,name,nagar
+rec-008900,indicvoices,name,vartman
+rec-009417,indicvoices,acronym,cat
+rec-009572,indicvoices,name,meesho
+rec-009666,indicvoices,number,60000
+rec-009666,indicvoices,number,60000
+rec-009815,indicvoices,name,meesho
+rec-010026,indicvoices,name,bluetooth
+rec-010124,indicvoices,name,meesho
+rec-010124,indicvoices,number,3
+rec-010124,indicvoices,number,4
+rec-010960,indicvoices,name,subi
+rec-011018,indicvoices,name,chunabhatti
+rec-011018,indicvoices,name,chunabhatti
+rec-011018,indicvoices,name,uber
+rec-011259,indicvoices,name,bhojan
+rec-011314,indicvoices,number,29
+rec-011696,indicvoices,name,kanchan
+rec-011696,indicvoices,name,kanchan
+rec-011696,indicvoices,name,niwas
+rec-011696,indicvoices,name,niwas
+rec-012172,indicvoices,name,mohan
+rec-012172,indicvoices,name,nagar
+rec-012442,indicvoices,name,kheda
+rec-012442,indicvoices,name,nariyal
+rec-012506,indicvoices,name,bungalow
+rec-012506,indicvoices,name,dhaba
+rec-012506,indicvoices,name,narekhera
+rec-012506,indicvoices,name,raju
+rec-012772,indicvoices,acronym,epfo
+rec-012829,indicvoices,digit string,20230417007
+rec-012829,indicvoices,number,6517
+rec-012887,indicvoices,name,gramin
+rec-012974,indicvoices,number,15
+rec-012974,indicvoices,number,2020
+rec-012974,indicvoices,number,21
+rec-012974,indicvoices,number,34
+rec-012974,indicvoices,number,365
+rec-012974,indicvoices,number,75
+rec-012974,indicvoices,number,99
+rec-012982,indicvoices,number,2024
+rec-012982,indicvoices,number,29
+rec-012982,indicvoices,number,6
+rec-013050,indicvoices,name,covovax
+rec-013127,indicvoices,digit string,84218263204
+rec-013365,indicvoices,digit string,891953781172
+rec-013578,indicvoices,amount,300
+rec-013578,indicvoices,name,amazon
+rec-013598,indicvoices,acronym,pan
+rec-013598,indicvoices,digit string,1291405045104408
+rec-013598,indicvoices,digit string,80014953
+rec-013808,indicvoices,acronym,apl
+rec-013808,indicvoices,digit string,20230417003
+rec-013808,indicvoices,number,8494
+rec-013810,indicvoices,name,piardo
+rec-013810,indicvoices,number,24
+rec-013827,indicvoices,digit string,292374983994
+rec-013827,indicvoices,name,kush
+rec-013827,indicvoices,name,mawda
+rec-013890,indicvoices,name,bergner
+rec-013890,indicvoices,name,sri
+rec-013890,indicvoices,name,sri
+rec-013890,indicvoices,name,tattva
+rec-013911,indicvoices,digit string,086808511423
+rec-013911,indicvoices,number,3547
+rec-013919,indicvoices,acronym,lpl
+rec-013919,indicvoices,number,0
+rec-013919,indicvoices,number,2023
+rec-013919,indicvoices,number,3
+rec-013919,indicvoices,number,38
+rec-013919,indicvoices,number,41
+rec-013919,indicvoices,number,70
+rec-013919,indicvoices,number,94
+rec-013933,indicvoices,name,laxton
+rec-014047,indicvoices,digit string,988554
+rec-014256,indicvoices,digit string,813284
+rec-014256,indicvoices,name,cowin
+rec-014270,indicvoices,name,cliq
+rec-014394,indicvoices,acronym,api
+rec-014394,indicvoices,acronym,pran
+rec-014394,indicvoices,digit string,99393297814
+rec-014414,indicvoices,digit string,89538271626
+rec-014470,indicvoices,acronym,mca
+rec-014470,indicvoices,number,2021
+rec-014470,indicvoices,number,2022
+rec-014480,indicvoices,digit string,11572
+rec-014506,indicvoices,digit string,149179386878
+rec-014665,indicvoices,digit string,371032397
+rec-014726,indicvoices,acronym,ax
+rec-014726,indicvoices,digit string,92926350891
+rec-014745,indicvoices,digit string,20230417002
+rec-014745,indicvoices,number,0656
+rec-014790,indicvoices,acronym,aicte
+rec-014790,indicvoices,number,17
+rec-014790,indicvoices,number,2021
+rec-014790,indicvoices,number,2022
+rec-014795,indicvoices,digit string,20230417012
+rec-015027,indicvoices,digit string,92072144373
+rec-015130,indicvoices,digit string,64748968879
+rec-015543,indicvoices,acronym,mp
+rec-015570,indicvoices,digit string,8364974198264
+rec-015570,indicvoices,name,diwan
+rec-015570,indicvoices,name,gramin
+rec-015570,indicvoices,name,riddhi
+rec-015575,indicvoices,name,craftsvilla
+rec-015992,indicvoices,digit string,866894928685123
+rec-015992,indicvoices,name,bank
+rec-015992,indicvoices,name,karur
+rec-015992,indicvoices,name,vysya
+rec-016321,indicvoices,acronym,aicte
+rec-016321,indicvoices,number,2018
+rec-016321,indicvoices,number,2019
+rec-016381,indicvoices,acronym,cack
+rec-016381,indicvoices,acronym,pin
+rec-016381,indicvoices,digit string,890123456
+rec-016513,indicvoices,acronym,iccu
+rec-016700,indicvoices,name,kores
+rec-016700,indicvoices,name,voila
+rec-016744,indicvoices,acronym,mpin
+rec-016744,indicvoices,digit string,68744290995
+rec-016744,indicvoices,name,cowin
+rec-017003,indicvoices,acronym,uan
+rec-017003,indicvoices,digit string,118867186786
+rec-017210,indicvoices,acronym,covid

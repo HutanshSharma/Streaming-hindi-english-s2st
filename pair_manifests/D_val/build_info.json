@@ -1,0 +1,35 @@
+{
+ "settings": {
+  "seed": 0,
+  "delay_seconds": [
+   4.5,
+   6.0
+  ],
+  "delta_max": 0.5,
+  "pause_max": 0.5,
+  "max_end_lag": 8.0,
+  "min_gap": 0.2,
+  "min_cut_gap": 0.04,
+  "keep_lead": 0.05,
+  "keep_tail": 0.15
+ },
+ "records_built": 438,
+ "records_skipped": 0,
+ "records_held_out": 0,
+ "hindi_hours": 3.59,
+ "track_hours": 4.05,
+ "seconds_english_starts_after_its_hindi_sentence_starts": {
+  "median": 5.423,
+  "p90": 6.213
+ },
+ "seconds_english_ends_after_its_hindi_sentence_ends": {
+  "median": 4.589,
+  "p90": 6.834,
+  "max": 12.709
+ },
+ "seconds_english_ends_after_the_hindi_audio_ends": {
+  "median": 3.927,
+  "p90": 7.165,
+  "max": 12.453
+ }
+}

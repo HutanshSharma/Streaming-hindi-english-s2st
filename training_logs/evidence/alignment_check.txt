@@ -1,0 +1,8 @@
+clips in pairs.jsonl:      71747
+rows in the alignment:     71747
+clips aligned:             71747
+blocking problems:         0
+   warning:early_last_word         7
+   warning:long_word               3
+   warning:low_asr_similarity      2455
+RESULT: PASS

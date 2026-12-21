@@ -1,0 +1,39 @@
+{
+ "steps": 50,
+ "loss_first_steps": 4.2974,
+ "loss_last_steps": 0.3481,
+ "dev_loss_trained_model": 2.9464,
+ "dev_loss_reloaded": {
+  "full checkpoint": 2.9464,
+  "LoRA adapter": 2.9452
+ },
+ "loss_finite": true,
+ "loss_fell": true,
+ "reload_matches": true,
+ "passed": true,
+ "config": {
+  "method": "lora",
+  "lora_rank": 128,
+  "lora_scaling": 2.0,
+  "lora_on": "all",
+  "variant": "A",
+  "exclude": [],
+  "batch_size": 4,
+  "accumulate": 1,
+  "max_steps": 50,
+  "warmup_share": 0.1,
+  "lr": 0.0001,
+  "weight_decay": 0.1,
+  "clip_grad": 1.0,
+  "text_pad_weight": 0.5,
+  "semantic_weight": 100.0,
+  "seed": 0,
+  "log_every": 1,
+  "eval_every": 50,
+  "ckpt_every": 50,
+  "dev_pairs": 8,
+  "generate_pairs": 0,
+  "limit_train": 20,
+  "dev_batch": 4
+ }
+}

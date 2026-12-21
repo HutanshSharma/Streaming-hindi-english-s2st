@@ -1,0 +1,11 @@
+# Python packages of the container image, as setup_image.sh installs them (Python 3.10, Ubuntu 22.04).
+# torch comes from the CUDA 12.8 index:
+#   pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu128
+torch==2.9.1
+moshi==0.2.13
+# setup_image.sh installs aiohttp without a version; the training cluster had 3.11.18. The server and
+# test_client.py were tested with 3.10.11, 3.11.18 and 3.14.
+aiohttp
+#
+# For the protocol test without a GPU (fake_backend.py and test_client.py) only aiohttp is needed:
+#   pip install aiohttp

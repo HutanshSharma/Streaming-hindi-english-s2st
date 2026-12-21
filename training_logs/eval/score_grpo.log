@@ -1,0 +1,98 @@
+=== waiting for the training to end, Wed Dec  2 19:30:31 UTC 2026
+=== training has ended, scoring starts Wed Dec  2 19:30:31 UTC 2026
+438 records listed, 0 already done, 438 to run
+GPU: NVIDIA H100 80GB HBM3
+32/438 records, last batch 24 s for 5.7 min of Hindi
+64/438 records, last batch 26 s for 6.2 min of Hindi
+96/438 records, last batch 27 s for 6.8 min of Hindi
+128/438 records, last batch 28 s for 7.6 min of Hindi
+160/438 records, last batch 29 s for 8.6 min of Hindi
+192/438 records, last batch 31 s for 9.6 min of Hindi
+224/438 records, last batch 34 s for 11.4 min of Hindi
+256/438 records, last batch 40 s for 14.4 min of Hindi
+288/438 records, last batch 45 s for 19.0 min of Hindi
+320/438 records, last batch 49 s for 22.9 min of Hindi
+352/438 records, last batch 51 s for 24.9 min of Hindi
+384/438 records, last batch 55 s for 26.8 min of Hindi
+416/438 records, last batch 59 s for 29.9 min of Hindi
+438/438 records, last batch 50 s for 21.6 min of Hindi
+{
+ "records_run_now": 438,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 547.5,
+ "hindi_audio_seconds": 12920.9
+}
+438 records in the run, 0 already transcribed, 438 to do
+Whisper large-v3 on cuda
+25/438 records, 10 s so far
+50/438 records, 21 s so far
+75/438 records, 32 s so far
+100/438 records, 44 s so far
+125/438 records, 56 s so far
+150/438 records, 69 s so far
+175/438 records, 81 s so far
+200/438 records, 96 s so far
+225/438 records, 113 s so far
+250/438 records, 135 s so far
+275/438 records, 163 s so far
+300/438 records, 195 s so far
+325/438 records, 230 s so far
+350/438 records, 264 s so far
+375/438 records, 299 s so far
+400/438 records, 337 s so far
+425/438 records, 374 s so far
+438/438 records, 394 s so far
+done: 233.5 min of English audio in 394 s; results in /mnt/localssd/user/eval_runs/full_grpo3_A_val/asr.jsonl
+
+speech                                 base    A SFT   A GRPO
+bleu                                  29.16    40.66     42.2
+bleu_masked                           29.86    41.32     42.9
+acronym                               60.57    65.14     64.0
+amount                                84.65    95.05     89.6
+corrected value kept                   75.0     87.5     87.5
+digit string                          34.21    73.95    70.53
+month or weekday                      98.17    98.17    97.26
+name                                  75.83    80.43    74.65
+name, exact spelling                  67.27     70.8    65.99
+negations kept                        91.18    94.93    93.14
+number                                75.99    84.75    85.59
+questions kept                        70.95    78.12    84.47
+first_word_after_hindi_starts          3.91      3.3     2.87
+last_word_after_hindi_ends             2.48     2.46     2.09
+average_lag                            3.13     2.82     2.45
+laal                                   4.19      3.5     3.04
+extra_negations                          51       76       61
+unpunctuated_clips                       20      112       94
+
+text stream                            base    A SFT   A GRPO
+bleu                                  29.95    43.18    45.06
+bleu_masked                           30.48    43.71    45.57
+acronym                               71.43    76.57    80.57
+amount                                91.58    98.02    95.54
+corrected value kept                   87.5    93.75    93.75
+digit string                          54.74    78.95    80.53
+month or weekday                      98.17    98.17    97.26
+name                                  80.43     89.3    85.88
+name, exact spelling                  73.69    86.31    82.14
+negations kept                        91.83     95.1     93.3
+number                                83.31     89.8    91.96
+questions kept                        72.96    83.02    88.68
+first_word_after_hindi_starts          4.29     3.65     3.21
+last_word_after_hindi_ends             1.92     2.35     1.99
+average_lag                            3.28     3.23     2.87
+laal                                   4.33     3.31     2.92
+extra_negations                          49       74       60
+unpunctuated_clips                        0        0        0
+
+ended by the model                      434      438      438
+=== scoring finished Wed Dec  2 19:47:13 UTC 2026

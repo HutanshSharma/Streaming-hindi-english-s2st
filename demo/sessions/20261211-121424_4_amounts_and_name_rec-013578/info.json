@@ -1,0 +1,22 @@
+{
+ "session_id": "demo-121409",
+ "started": "2026-12-11T12:14:24",
+ "input": "4_amounts_and_name_rec-013578.wav",
+ "input_sha256": "40d1100225291892018144c50894b3c034e453667732a504a65dec6412d8e905",
+ "server": "ws://127.0.0.1:18477/ws",
+ "output_device": "Speaker (Realtek(R) Audio)",
+ "ear_mode": "both",
+ "playback_buffer_s": 0.12,
+ "hindi_seconds": 12.4,
+ "english_frames": 183,
+ "hindi_speech_starts_s": 0.0,
+ "english_sound_starts_s": 4.54,
+ "english_after_hindi_s": 4.54,
+ "english_after_hindi_model_s": 4.0,
+ "session_complete_after_input_end_s": 2.49,
+ "session_complete_received": true,
+ "playback_gaps": 7,
+ "connect_s": 0.28,
+ "text_stream_received": true,
+ "english_text": "Can you stop automatically sending four hundred rupees per year to Bhakti Hatwal? And can you send three hundred rupees on Amazon Pay?"
+}

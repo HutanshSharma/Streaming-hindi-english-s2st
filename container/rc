@@ -1,0 +1,22 @@
+#!/bin/sh
+# Start-up script of the container. Enroot runs /etc/rc when the container is started with no
+# command, which is how the evaluation starts it: this brings up the streaming server on port
+# 8000 (/ws and /health). With a command, that command runs instead (for debugging).
+
+# everything is inside the image; nothing may be fetched
+export HF_HUB_OFFLINE=1
+export TRANSFORMERS_OFFLINE=1
+export HF_DATASETS_OFFLINE=1
+export PYTHONUNBUFFERED=1
+export TOKENIZERS_PARALLELISM=false
+# moshi compiles two small functions with torch.compile on first use, which needs a C compiler;
+# the image has none, so that step is turned off (the server was tested with the same setting)
+export NO_TORCH_COMPILE=1
+export S2S_MODEL_DIR=/opt/model
+export HOME=/tmp
+
+if [ "$#" -gt 0 ]; then
+    exec "$@"
+fi
+cd /opt/app || exit 1
+exec /opt/venv/bin/python server.py

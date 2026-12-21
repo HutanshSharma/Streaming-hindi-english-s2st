@@ -1,0 +1,16 @@
+{
+ "records_run_now": 438,
+ "model_weight": "model.safetensors",
+ "lora_weight": null,
+ "sampling": {
+  "temp": 0.8,
+  "temp_text": 0.8,
+  "top_k": 250,
+  "top_k_text": 250
+ },
+ "seed": 42,
+ "batch_size": 32,
+ "tail_seconds": 25.0,
+ "generation_seconds": 547.7,
+ "hindi_audio_seconds": 12920.9
+}
